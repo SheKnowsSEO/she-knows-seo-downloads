@@ -11,7 +11,7 @@ Download the editable book and save your own copy. Use the [guide to each sectio
 ### If you want to talk it out
 
 1. Download the file for your AI. Leave it zipped.
-2. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer** and select the ZIP. In Claude, open **Customize → Skills**, choose the upload option, select the .skill file and enable your own copy.
+2. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer** and select the ZIP. In Claude, open **Plugins → Add → Upload plugin** if that’s the menu you see. It accepts the .skill file and previews its name before you click **Upload**. Some accounts show the upload control under **Customize → Skills**. Enable your personal copy. If either AI finds an existing personal Brand Brain, keep it and back it up before replacing anything.
 3. Start a chat and say “Use AI Brand Brain. Interview me one question at a time. Start with the first section and help me save our progress.”
 4. When you pause, finish the save in your account and check the answer version in a fresh chat. Keep a dated personal download.
 
