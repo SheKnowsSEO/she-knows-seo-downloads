@@ -643,29 +643,41 @@ def export(data, directory, want_pdf=False, final=False, target='standard'):
         for p in sorted((out/'ai-brand-brain').iterdir()):
             if p.is_file(): z.write(p,'ai-brand-brain/'+p.name)
     shutil.copyfile(archive,out/(stem+'.zip'))
-    pdf_path=None
+    pdf_path = None
+    pdf_issue = None
     if want_pdf:
-        office=shutil.which('soffice') or shutil.which('libreoffice')
-        if not office: raise ValueError('PDF conversion is unavailable here. DOCX, HTML and installation files are ready. Use the host PDF tool, or print the HTML/Word document to PDF; do not label it as a generated PDF yet.')
-        with tempfile.TemporaryDirectory(prefix='brand-brain-lo-') as profile:
-            cmd=[office,'-env:UserInstallation='+pathlib.Path(profile).as_uri(),'--headless','--convert-to','pdf','--outdir',str(out.resolve()),str(docx.resolve())]
-            try: subprocess.run(cmd,check=True,timeout=90,capture_output=True)
-            except subprocess.SubprocessError as exc:
-                raise ValueError('The editable book and installation package were created, but PDF conversion failed. Use the host PDF tool or print the DOCX/HTML to PDF. A PDF has not been verified.') from exc
-        pdf_path=out/(stem+'.pdf')
-        if not pdf_path.exists() or not pdf_path.read_bytes().startswith(b'%PDF'): raise ValueError('PDF output was not created')
+        office = shutil.which('soffice') or shutil.which('libreoffice')
+        if office:
+            with tempfile.TemporaryDirectory(prefix='brand-brain-lo-') as temp:
+                temp_dir = pathlib.Path(temp)
+                cmd = [office, '-env:UserInstallation=' + (temp_dir/'user').as_uri(),
+                       '--headless', '--convert-to', 'pdf', '--outdir', temp, str(docx.resolve())]
+                try:
+                    subprocess.run(cmd, check=True, timeout=90, capture_output=True)
+                    rendered_pdf = temp_dir / (stem + '.pdf')
+                    if rendered_pdf.read_bytes().startswith(b'%PDF'):
+                        pdf_path = out / rendered_pdf.name
+                        shutil.move(str(rendered_pdf), pdf_path)
+                    else:
+                        pdf_issue = 'The renderer returned an invalid PDF.'
+                except (OSError, subprocess.SubprocessError):
+                    pdf_issue = 'The PDF renderer could not produce the file.'
+        else:
+            pdf_issue = 'PDF conversion is unavailable here.'
     rendered={(r['field_id'],r['entity_id']):r['value'] for r in import_book(docx,data)['changes']}
     mismatches=[record_key(r['field_id'],r['entity_id']) for r in data['records'] if r['status']=='confirmed' and rendered.get((r['field_id'],r['entity_id']))!=r['value']]
     if mismatches:raise ValueError('Generated Word book differs from saved answers: '+', '.join(mismatches))
     payload=[out/(stem+ext) for ext in ['.docx','.md','.html','.json','.skill','.zip']]+([pdf_path] if pdf_path else [])
     manifest={'target':target,'status':'FINAL' if final else 'DRAFT','workflow':workflow(data),'brand':data['name'],'brand_id':data['brand_id'],'version':data['version'],'updated_at':data['updated_at'],'data_hash':digest(data),'docx_confirmed_values_verified':sum(r['status']=='confirmed' for r in data['records']),'pdf_generated':bool(pdf_path),'pdf_content_and_link_verification':'Required separately' if pdf_path else 'Not generated','files':[]}
+    if pdf_issue:
+        manifest['pdf_issue'] = pdf_issue + ' Open the filled Word workbook and save it as PDF.'
     for p in payload:
         manifest['files'].append({'name':p.name,'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
     write(out/'export-manifest.json',manifest)
     owner=out/(stem+'-owner-download.zip')
     with zipfile.ZipFile(owner,'w',zipfile.ZIP_DEFLATED) as z:
         for p in payload+[out/'export-manifest.json']:z.write(p,p.name)
-    return {'directory':str(out),'version':data['version'],'pdf':str(pdf_path) if pdf_path else None,'owner_bundle':str(owner),'files':manifest['files']}
+    return {'directory':str(out),'version':data['version'],'pdf':str(pdf_path) if pdf_path else None,'owner_bundle':str(owner),'pdf_issue':manifest.get('pdf_issue'),'files':manifest['files']}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--profile',default=str(ROOT/'brand-data.json'))

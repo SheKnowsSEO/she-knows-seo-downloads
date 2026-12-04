@@ -5,7 +5,7 @@ description: Build, import, use and update your personal AI Brand Brain for busi
 
 # AI Brand Brain
 
-Method version: 0.3.4. Start every build/import by reading `interview.md`. Interview order and completion gates are mandatory. This is a complete workbook process, not a short brand questionnaire.
+Method version: 0.3.5. Start every build/import by reading `interview.md`. Interview order and completion gates are mandatory. This is a complete workbook process, not a short brand questionnaire.
 
 ## Saved format and platform route
 
@@ -51,6 +51,10 @@ Maintain coverage of every workbook field. Unanswered, proposed and needs confir
 At natural section boundaries, on pause, and after requested lasting changes, prepare a versioned checkpoint and update all derived references from that same data. Keep the method stable and personalise the reference files. In ChatGPT, use the available built-in `skill-creator` workflow to update this exact installed skill, including its reference files; explicitly using that route succeeded after ordinary chat had claimed saving was unavailable. In Claude, prefer the installed skill menu > Edit with Claude for conversational editing. Use the host’s actual installed-skill save/update capability, with readback. If a final button is required, explain that single step plainly. Never say the installed skill is updated merely because you wrote a file, edited a chat artifact or produced a ZIP.
 
 If the host cannot persist the change, provide the latest downloadable replacement package/checkpoint and say exactly what remains to install. Continue using the confirmed change within this chat while clearly distinguishing that from future-chat availability. Do not discard useful work because installation is unavailable.
+
+## Final approval on either route
+
+The buyer's final approval triggers delivery in this same reply, even if they simply say “yes” or “thanks”. This applies equally to the interview, a filled workbook import and a resumed final review. After the completion checks pass, open the “Finish both routes” section of platform-setup.md. Generate and link the personalised owner ZIP now. In the same visible reply walk the buyer through saving and unzipping it, name the editable book, and guide their storage choice. Do this even if a primary home is already recorded. Give the recommended folder and ask the one usage question there, or tailor the next step if the answer is already known. Never wait for a separate export or storage request. If file creation fails, explain what is available and give the storage steps anyway. For incomplete reviews keep the draft gates above.
 
 ## Finished and reusable
 

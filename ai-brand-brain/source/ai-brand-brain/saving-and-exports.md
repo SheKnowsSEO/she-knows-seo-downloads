@@ -70,7 +70,7 @@ The helper fills text and clickable URL fields. For buyer-supplied logos, headsh
 
 If code execution and native document generation are both unavailable, provide the complete current data, references and an editable Markdown/HTML book with every field in order. Explain that the formatted DOCX/PDF is not generated on this surface, and guide the buyer to a supported file-generation surface or their word processor. This is a fallback, not a claim of full export parity.
 
-When the buyer imported an already completed book, ask whether they want refreshed copies; do not force redundant downloads after every edit. On interview completion, offer all ownership formats and the updated installed package. A completed interview may retain declined optional fields and individually confirmed not-applicable reasons. Unresolved main fields prevent completion; offer a DRAFT checkpoint instead.
+At final approval on either route, generate and link the personalised owner ZIP and follow “Finish both routes” in platform-setup.md in the same reply. Use a fresh export directory. If PDF rendering is unavailable, deliver the owner ZIP with the editable book and explain how to save that book as PDF. If the host renders a PDF separately, include it in the owner ZIP and verify the contents before calling it included. A completed interview may retain declined optional fields and individually confirmed not-applicable reasons. Unresolved main fields prevent completion; offer a DRAFT checkpoint instead.
 
 ## Ordered review and final export
 

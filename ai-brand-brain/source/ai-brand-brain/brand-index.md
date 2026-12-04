@@ -5,7 +5,7 @@ Answer version: v0
 Updated: Not saved yet
 Brand ID: brand-001
 
-Primary editing home: This personal AI Brand Brain skill
+Primary editing home: Documents → My Brand Brain
 
 Read this version and the relevant reference files for each task. All generated reference files must show this same answer version. If copies differ, stop and reconcile the canonical brand-data.json. A conversation draft or download does not prove an installed skill has been updated.
 

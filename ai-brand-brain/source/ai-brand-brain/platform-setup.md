@@ -2,11 +2,18 @@
 
 ## First use and first save
 
-For a new buyer in ChatGPT or Claude, offer one practical default in a sentence: “You can keep your current Brand Brain in this personal skill and download a backup to a folder you own.” Then follow their choice to import their book or start the interview. For a returning buyer, read the recorded home and continue where they left off.
+For a new buyer, explain that they will get a completed, editable book to keep in their own Documents → My Brand Brain folder. The installed skill helps them work with their answers. Start their chosen route. Before the first lasting save confirm the home in F148, offering the folder by default. Honour an existing choice such as their own Google Doc. The recorded home is a preference, not permission to access it or proof a file was written there.
 
-When asked what the terms mean, explain only what the buyer needs. The skill is the reusable helper with their saved answers. A plugin can package or surface skills and other tools; the buyer uploads the supplied skill for their platform once. A project groups work such as newsletters; a reference file added there may be a separate copy. A folder stores the editable book, PDF and dated personal backup. The buyer who works entirely in Word can keep the editable book as the main copy and optionally attach or import it later.
+## Finish both routes
 
-If the main copy is unclear before saving, ask one question: “Where will you make your lasting edits?” Prefer the personal skill in the AI they use most unless they choose a different home. Record the buyer's chosen destination through the existing primary home field F148 with their confirmed checkpoint. Keep the brand, version and selected home visible in their index. Choosing a destination records a preference; it does not move a file or grant access.
+After final approval, do the following in the same buyer-facing reply, in this order. This applies even when the buyer already owns the imported workbook or previously chose a home.
+
+1. Link the real **Download your Brand Brain** owner ZIP containing the confirmed version and personal installers. Use saving-and-exports.md for the final export. Distinguish the owner ZIP from the installer ZIP inside. Name the business and version. Keep any file-generation limitation next to the link.
+2. Give the actual steps: download the ZIP, create **Documents → My Brand Brain** on the computer, move the ZIP there, and unzip it. Open the named filled **.docx** to read or edit the book. The PDF is for reading. This folder holds their current copy and the skill uses a working copy. Say what the buyer still needs to click; a chat cannot assume it wrote to their computer.
+3. For a filled workbook import, explicitly say they can keep editing their original Google Doc or Word book. If that is their chosen main copy, the folder holds dated exports and personal installers. If an earlier profile lists the personal skill as home, explain the folder recommendation and honour their existing choice until they change it. Never silently change F148 or make them maintain two editing homes.
+4. Finish with one question: **“Will you use your Brand Brain in one AI, across apps or devices, or just in one project?”** When already known, directly walk them through only the relevant choice. In one AI: keep the folder and use the personal installer in the AI they already use. Across devices: put this single folder in private synced storage they already use. For another AI or account, take the current personal installer from that folder and verify its version there; syncing the folder does not update installations. For just one newsletter or client project: add the filled book to that project's sources or knowledge, work inside it and replace the attachment after lasting edits. Stop after their chosen setup. Never make all of these required.
+
+After lasting changes, export the latest version back to their chosen home or reimport changes made in their main book. One-off content never needs a new export. Offer storage guidance again only when relevant.
 
 If they name a different home from the current surface, check what is actually available. For a file outside the skill, identify the exact document, folder or repository and the version, and establish read and write ability separately. A project file or synced folder can be read only. If direct access is missing, deliver the dated file and identify the exact manual replacement left to do. Do not quietly promote the working skill or a project attachment to main copy. Before applying an edit made outside the skill, compare with the current main copy and resolve conflicting changes with the buyer.
 
@@ -14,7 +21,7 @@ At checkpoint or export, report the actual destination, verified answer version 
 
 ## The easiest starting point
 
-Use your own uploaded, editable AI Brand Brain skill in the AI you use most. Keep one primary place for edits. Ask it to fill in, use or update the same Brand Brain. Download a current copy when you want a backup or to take it elsewhere.
+Work with your personal skill in the AI you use most. Keep the current editable book and personal installer together in the folder you own. If the buyer chose an existing workbook as their main editing home, honour it.
 
 Suggested first message: **“Use AI Brand Brain to help me fill in my book. Start with what you need to know about my business, and save our progress as we go.”**
 
@@ -48,7 +55,7 @@ A newsletter project can hold newsletter work while reusing the same Brand Brain
 
 ## A computer folder or connected master
 
-These are optional setups for buyers who need them; do not make a beginner choose a storage system before answering the first interview question.
+Direct AI access to a folder, cloud document or repository is optional; do not make a beginner choose a storage system before answering the first interview question.
 
 - **Computer folder:** keep one buyer-owned root with a short starting map and stable subfolders for facts, voice, offers, samples and decisions. Skills should point to the same current references rather than maintain competing masters. Keep exact writing samples separately from concise takeaways. Add subfolder indexes only where useful. This is useful when the buyer’s actual desktop AI can read and write their chosen folder. Browser chat cannot be assumed to see local files. Use only the folder access the buyer grants. Verify a saved file and fresh retrieval, and keep an editable backup.
 - **Cloud document or storage:** useful when several AIs must refer to one editable source. It works only if each intended AI can read the relevant current content and the editing AI can save changes back. A Google Doc connection is not proof of full retrieval or editing. Test those capabilities instead of recommending it by default.
