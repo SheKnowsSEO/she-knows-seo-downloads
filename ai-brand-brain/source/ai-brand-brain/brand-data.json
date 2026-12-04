@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "method_version": "0.3.4",
+  "book_version": "2026-11-28",
+  "brand_id": "brand-001",
+  "name": "",
+  "version": 0,
+  "updated_at": null,
+  "primary_home": "This personal AI Brand Brain skill",
+  "events": [],
+  "section_reviews": {},
+  "optional_decisions": {},
+  "entities": {
+    "audience": [],
+    "offers": [],
+    "freebies": [],
+    "partners": []
+  },
+  "answers": {},
+  "proposed": {},
+  "needs_confirmation": {},
+  "not_applicable": {},
+  "unanswered": {},
+  "skipped": [],
+  "evidence": {},
+  "evidence_for": {},
+  "categories": {},
+  "default_evidence": null
+}

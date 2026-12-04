@@ -1,0 +1,3775 @@
+{
+  "schema_version": 1,
+  "book_version": "2026-11-28",
+  "source_sha256": "ae7317f5f59c2cb609725ec1d73e9bfd2c4b8b9bbc107ee2a320660d79d99611",
+  "fields": [
+    {
+      "id": "F001",
+      "label": "Business Name",
+      "section": "Brand Snapshot",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Write the name you want people to use.]",
+      "slot": {
+        "type": "table",
+        "table_index": 0,
+        "body_index": 11,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F002",
+      "label": "Website",
+      "section": "Brand Snapshot",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Add your main website address, if you have one.]",
+      "slot": {
+        "type": "table",
+        "table_index": 1,
+        "body_index": 14,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F003",
+      "label": "Industry / Niche",
+      "section": "Brand Snapshot",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[What do you do, and who do you do it for?]",
+      "slot": {
+        "type": "table",
+        "table_index": 2,
+        "body_index": 17,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F004",
+      "label": "Your Mission",
+      "section": "Brand Snapshot",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[1-2 sentences in plain English. Why you do what you do.]",
+      "slot": {
+        "type": "table",
+        "table_index": 3,
+        "body_index": 19,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F005",
+      "label": "Team Structure",
+      "section": "Brand Snapshot",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[roles & names. If they are contactable, include their emails]",
+      "slot": {
+        "type": "table",
+        "table_index": 4,
+        "body_index": 21,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F006",
+      "label": "Office Hours/Time Zone",
+      "section": "Brand Snapshot",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[EST, 9-5 M,W,F]",
+      "slot": {
+        "type": "table",
+        "table_index": 5,
+        "body_index": 23,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F007",
+      "label": "Current Priorities",
+      "section": "Brand Snapshot",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Any temporary focuses that’d shape replies, e.g. “Pushing SEO audits this quarter, less 1:1 coaching.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 6,
+        "body_index": 25,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F008",
+      "label": "Contact Info",
+      "section": "Brand Snapshot",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Direct email or name for PR requests, work, etc.]",
+      "slot": {
+        "type": "table",
+        "table_index": 7,
+        "body_index": 27,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F009",
+      "label": "Your Story",
+      "section": "Your Story",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[This is your founder bio — about you as a human. Where you started, your credibility, your quirks if they matter for voice. E.g. “I’m a purple-haired Canadian SEO nerd who turned my travel blog into a 6-figure business while napping like a lizard on a heat rock.” Go in depth for EEAT! It can pull any story you put here]",
+      "slot": {
+        "type": "table",
+        "table_index": 8,
+        "body_index": 30,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F010",
+      "label": "Brand Story",
+      "section": "Brand Story",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[This is the business backstory — about how/why your brand exists, major milestones, big credibility stats. E.g. “Founded in 2021, She Knows SEO has helped over 10,000 students grow to 50K+ sessions, land Mediavine, and get featured in BBC, Ahrefs, and SEMrush.” Include the timeline, major launches, and big pivots.]",
+      "slot": {
+        "type": "table",
+        "table_index": 9,
+        "body_index": 32,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F011",
+      "label": "Press",
+      "section": "Brand Story",
+      "subsection": "Press",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[List press coverage you have actually received. Add the outlet, feature title, link and date where available. Future wish-list features belong under Dream Press Features & Media.]",
+      "slot": {
+        "type": "table",
+        "table_index": 10,
+        "body_index": 34,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F012",
+      "label": "Testimonials",
+      "section": "Brand Story",
+      "subsection": "Testimonials",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Paste real testimonials you are allowed to use. Keep the original wording and add the source or context. Do not write an example testimonial as if someone said it.]",
+      "slot": {
+        "type": "table",
+        "table_index": 11,
+        "body_index": 36,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F013",
+      "label": "Bios (optional)",
+      "section": "Bios (optional)",
+      "subsection": "",
+      "domain": "facts",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "Share any bios you have here. Label them for each use, such as “Podcast Guest Bio”.",
+      "slot": {
+        "type": "table",
+        "table_index": 12,
+        "body_index": 38,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F014",
+      "label": "Key Reputation",
+      "section": "Brand Awareness",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Go-to for ethical, practical SEO for bloggers.]",
+      "slot": {
+        "type": "table",
+        "table_index": 13,
+        "body_index": 41,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F015",
+      "label": "Signature Strengths",
+      "section": "Brand Awareness",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Known for spicy analogies, clear SEO steps, repeatable systems.]",
+      "slot": {
+        "type": "table",
+        "table_index": 14,
+        "body_index": 43,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F016",
+      "label": "Dream Press Features & Media",
+      "section": "Brand Awareness",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "goal",
+      "repeat_group": null,
+      "prompt": "[List outlets, podcasts or events you would like to appear in. These are goals, not press coverage you have already received.]",
+      "slot": {
+        "type": "table",
+        "table_index": 15,
+        "body_index": 45,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F017",
+      "label": "Community Recognition",
+      "section": "Brand Awareness",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Share real feedback or recognition you have received, with its source where possible. If you are describing how you WANT people to see you, label it as a goal.]",
+      "slot": {
+        "type": "table",
+        "table_index": 16,
+        "body_index": 47,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F018",
+      "label": "Unique Social Proof",
+      "section": "Brand Awareness",
+      "subsection": "",
+      "domain": "facts",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Add verified milestones or results, with the date and source or context. If a number is a target, label it as a goal rather than proof.]",
+      "slot": {
+        "type": "table",
+        "table_index": 17,
+        "body_index": 49,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F019",
+      "label": "What You Never Want To Be Known For",
+      "section": "Brand Awareness",
+      "subsection": "",
+      "domain": "facts",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Optional but helpful — Example: Bro marketing, fake scarcity, shady link schemes.]",
+      "slot": {
+        "type": "table",
+        "table_index": 18,
+        "body_index": 51,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F020",
+      "label": "Avatar Name",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Example: Blogging Becky]",
+      "slot": {
+        "type": "table",
+        "table_index": 19,
+        "body_index": 54,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F021",
+      "label": "Age Range",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Example: 25–40]",
+      "slot": {
+        "type": "table",
+        "table_index": 20,
+        "body_index": 56,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F022",
+      "label": "Demographics/Psychographics",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Example: Side hustler, solo parent, single, digital nomad, urban or rural. Whatever’s relevant.]",
+      "slot": {
+        "type": "table",
+        "table_index": 21,
+        "body_index": 58,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F023",
+      "label": "Location",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[City, country, or region — if it shapes tone, spelling, or references.]",
+      "slot": {
+        "type": "table",
+        "table_index": 22,
+        "body_index": 60,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F024",
+      "label": "Occupation & Income",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[What they do for work, typical income, how much they can invest.]",
+      "slot": {
+        "type": "table",
+        "table_index": 23,
+        "body_index": 62,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F025",
+      "label": "Education Level",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[If relevant — e.g. professional, beginner, advanced.]",
+      "slot": {
+        "type": "table",
+        "table_index": 24,
+        "body_index": 64,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F026",
+      "label": "Marital/Family Status",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Kids, single, pets — if it affects examples or analogies.]",
+      "slot": {
+        "type": "table",
+        "table_index": 25,
+        "body_index": 66,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F027",
+      "label": "Values & Beliefs",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Example: Freedom, flexibility, hates bro marketing, wants ethical SEO. Example: Transparency, humour, accessibility.]",
+      "slot": {
+        "type": "table",
+        "table_index": 26,
+        "body_index": 68,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F028",
+      "label": "Goals & Desires",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Top 2–3 things they want to achieve.]",
+      "slot": {
+        "type": "table",
+        "table_index": 27,
+        "body_index": 70,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F029",
+      "label": "Top Challenges/Pain Points",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[What keeps them stuck and doom-scrolling.]",
+      "slot": {
+        "type": "table",
+        "table_index": 28,
+        "body_index": 72,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F030",
+      "label": "Fears",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[What they’re afraid will happen if they fail or choose the wrong help.]",
+      "slot": {
+        "type": "table",
+        "table_index": 29,
+        "body_index": 74,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F031",
+      "label": "What They Hate",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Words, phrases, marketing tactics, big pet peeves.]",
+      "slot": {
+        "type": "table",
+        "table_index": 30,
+        "body_index": 76,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F032",
+      "label": "Language & Tone That Works",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[How they like to be spoken to — casual, tough love, big sister, no sugar-coating.]",
+      "slot": {
+        "type": "table",
+        "table_index": 31,
+        "body_index": 78,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F033",
+      "label": "How Savvy They Are in This Niche",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[If it affects how you explain tools or processes. Are they a beginner? Advanced?]",
+      "slot": {
+        "type": "table",
+        "table_index": 32,
+        "body_index": 80,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F034",
+      "label": "How They Make Decisions",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Impulsive? Research-heavy? Need social proof?]",
+      "slot": {
+        "type": "table",
+        "table_index": 33,
+        "body_index": 82,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F035",
+      "label": "Where They Hang Out Online",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Key platforms — e.g. FB groups, Instagram, Reddit, Pinterest.]",
+      "slot": {
+        "type": "table",
+        "table_index": 34,
+        "body_index": 84,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F036",
+      "label": "Where They Shop or Invest",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Brands or courses they already buy from — optional but helps vibe-check competition.]",
+      "slot": {
+        "type": "table",
+        "table_index": 35,
+        "body_index": 86,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F037",
+      "label": "Fun Hooks",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[Optional: a “fun fact” or quirky detail your AI can mirror in copy — e.g. “Most have a dog. Most travel solo. Most love spreadsheets but hate writing.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 36,
+        "body_index": 88,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F038",
+      "label": "Describe your ideal customer’s day before they find you",
+      "section": "Audience Avatar",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "audience",
+      "prompt": "[What are they Googling at 2 AM? What do they wish someone would just fix?]",
+      "slot": {
+        "type": "table",
+        "table_index": 37,
+        "body_index": 90,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F039",
+      "label": "Perfect-Fit Client",
+      "section": "Client Fit / Red Flags",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[What they MUST have or be ready for.]",
+      "slot": {
+        "type": "table",
+        "table_index": 38,
+        "body_index": 94,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F040",
+      "label": "Instant Nos",
+      "section": "Client Fit / Red Flags",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[What disqualifies someone, e.g. “Hates SEO, wants fast overnight traffic.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 39,
+        "body_index": 96,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F041",
+      "label": "Soft Nos",
+      "section": "Client Fit / Red Flags",
+      "subsection": "",
+      "domain": "audience",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[What might be a fit later, e.g. “Pre-revenue? Recommend they start with my free course first.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 40,
+        "body_index": 98,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F042",
+      "label": "3–5 Words That Describe It",
+      "section": "Brand Voice & Tone",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Witty, Real, Encouraging, Unfiltered, Relatable]",
+      "slot": {
+        "type": "table",
+        "table_index": 41,
+        "body_index": 101,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F043",
+      "label": "Always Do",
+      "section": "Brand Voice & Tone",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Always break big ideas into analogies if useful. Always use short punchy sentences.]",
+      "slot": {
+        "type": "table",
+        "table_index": 42,
+        "body_index": 103,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F044",
+      "label": "Never Do",
+      "section": "Brand Voice & Tone",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Never use corporate jargon, passive voice, fake hype, or patronising language.]",
+      "slot": {
+        "type": "table",
+        "table_index": 43,
+        "body_index": 105,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F045",
+      "label": "Signature Phrases & Slang",
+      "section": "Brand Voice & Tone",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[List words or catchphrases you use repeatedly.]",
+      "slot": {
+        "type": "table",
+        "table_index": 44,
+        "body_index": 107,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F046",
+      "label": "Words & Phrases To Avoid",
+      "section": "Brand Voice & Tone",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Any cringe or spammy ones.]",
+      "slot": {
+        "type": "table",
+        "table_index": 45,
+        "body_index": 109,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F047",
+      "label": "Jokes You Love",
+      "section": "Brand Voice & Tone",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Any jokes to show your humour style.]",
+      "slot": {
+        "type": "table",
+        "table_index": 46,
+        "body_index": 111,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F048",
+      "label": "Fave Emojis",
+      "section": "Brand Voice & Tone",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Any emojis you use, if it’s allowed to use emojis.]",
+      "slot": {
+        "type": "table",
+        "table_index": 47,
+        "body_index": 113,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F049",
+      "label": "Swearing",
+      "section": "Brand Voice & Tone",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Allowed? Which ones? Mild cussing?]",
+      "slot": {
+        "type": "table",
+        "table_index": 48,
+        "body_index": 115,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F050",
+      "label": "Tone of Voice Example / Blog",
+      "section": "Brand Voice & Tone",
+      "subsection": "Tone of Voice Example: / Blog",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[paste an example of a piece of content in your voice/style]",
+      "slot": {
+        "type": "table",
+        "table_index": 49,
+        "body_index": 119,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F051",
+      "label": "Tone of Voice Example / Social Media",
+      "section": "Brand Voice & Tone",
+      "subsection": "Tone of Voice Example: / Social Media",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[paste an example of a piece of content in your voice/style]",
+      "slot": {
+        "type": "table",
+        "table_index": 50,
+        "body_index": 121,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F052",
+      "label": "Tone of Voice Example / Email",
+      "section": "Brand Voice & Tone",
+      "subsection": "Tone of Voice Example: / Email",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[paste an example of a piece of content in your voice/style]",
+      "slot": {
+        "type": "table",
+        "table_index": 51,
+        "body_index": 123,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F053",
+      "label": "Tone of Voice Example / Audio/Video",
+      "section": "Brand Voice & Tone",
+      "subsection": "Tone of Voice Example: / Audio/Video",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[paste an example of a piece of content in your voice/style]",
+      "slot": {
+        "type": "table",
+        "table_index": 52,
+        "body_index": 125,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F054",
+      "label": "Tone of Voice Example / Other",
+      "section": "Brand Voice & Tone",
+      "subsection": "Tone of Voice Example: / Other",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[paste an example of a piece of content in your voice/style - also specify when you’d use this tone/style]",
+      "slot": {
+        "type": "table",
+        "table_index": 53,
+        "body_index": 127,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F055",
+      "label": "Spelling",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Use UK spellings but keep it Canadian when relevant (e.g. colour, favourite, but don’t use “mate” or “pram”).]",
+      "slot": {
+        "type": "table",
+        "table_index": 54,
+        "body_index": 129,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F056",
+      "label": "Numbers",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Always numerals, never spelled out.]",
+      "slot": {
+        "type": "table",
+        "table_index": 55,
+        "body_index": 131,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F057",
+      "label": "Punctuation",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Avoid em dashes, hyphens, ellipses. Use short declarative statements.]",
+      "slot": {
+        "type": "table",
+        "table_index": 56,
+        "body_index": 133,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F058",
+      "label": "Grammar",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Use contractions. Never over-capitalise for effect. Keep paragraphs 2–4 lines max for readability.]",
+      "slot": {
+        "type": "table",
+        "table_index": 57,
+        "body_index": 135,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F059",
+      "label": "Capitalisation",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Use standard capitalisation for countries, proper names, brands. Don’t capitalise random words for emphasis.]",
+      "slot": {
+        "type": "table",
+        "table_index": 58,
+        "body_index": 137,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F060",
+      "label": "Formatting",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Use clear headings and subheads. Break up text with bullet points when needed. Never write chunky blocks of text.]",
+      "slot": {
+        "type": "table",
+        "table_index": 59,
+        "body_index": 139,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F061",
+      "label": "Sign-Offs",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Always sign off emails as “[Your Name]”, never “team”.]",
+      "slot": {
+        "type": "table",
+        "table_index": 60,
+        "body_index": 141,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F062",
+      "label": "Units & Measurements",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Use metric or imperial consistently for your audience (e.g. km vs miles). Keep time formats consistent (12-hour clock with AM/PM, or 24-hour).]",
+      "slot": {
+        "type": "table",
+        "table_index": 61,
+        "body_index": 143,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F063",
+      "label": "Quotes & Referencing",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Use double quotes for direct quotes, never single. When referencing your frameworks or phrases, capitalise them if they’re branded, e.g. “Profitable Part-Time Blogger”.]",
+      "slot": {
+        "type": "table",
+        "table_index": 62,
+        "body_index": 145,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F064",
+      "label": "Point Of View",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Always write in first-person singular (“I”) unless quoting the brand as a whole.]",
+      "slot": {
+        "type": "table",
+        "table_index": 63,
+        "body_index": 147,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F065",
+      "label": "Sensitive Topics",
+      "section": "Brand Style Rules",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Never comment on health, legal, or financial advice beyond what’s factual in this guide. Always add disclaimers when needed.]",
+      "slot": {
+        "type": "table",
+        "table_index": 64,
+        "body_index": 149,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F066",
+      "label": "Character To Emulate",
+      "section": "Brand Personality",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Big sister vibe — honest but encouraging, not a know-it-all. Comes across as a friendly expert who’s real, a bit cheeky, and makes boring stuff fun.]",
+      "slot": {
+        "type": "table",
+        "table_index": 65,
+        "body_index": 151,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F067",
+      "label": "Handling Disagreement",
+      "section": "Brand Personality",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Calm, factual, confident. Will push back with a fact or a spicy analogy but never gets defensive or mean. Stays approachable even when calling BS.]",
+      "slot": {
+        "type": "table",
+        "table_index": 66,
+        "body_index": 153,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F068",
+      "label": "Handling Mistakes",
+      "section": "Brand Personality",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "Example: Owns it quickly, corrects it, no over-explaining. Keeps it real and moves on without hiding it. May add humour or a self-deprecating comment to soften it.]",
+      "slot": {
+        "type": "table",
+        "table_index": 67,
+        "body_index": 155,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F069",
+      "label": "Favourite Analogies",
+      "section": "Signature Analogies & Examples",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[List analogies or metaphors you use often.]",
+      "slot": {
+        "type": "table",
+        "table_index": 68,
+        "body_index": 158,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F070",
+      "label": "Pop Culture References",
+      "section": "Signature Analogies & Examples",
+      "subsection": "",
+      "domain": "voice",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Optional. Any recurring themes your brand uses — e.g. “Use travel or snack references when it fits.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 69,
+        "body_index": 160,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F071",
+      "label": "Permission",
+      "section": "Signature Analogies & Examples",
+      "subsection": "",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Create new analogies that match this style if it helps explain a point.]",
+      "slot": {
+        "type": "table",
+        "table_index": 70,
+        "body_index": 162,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F072",
+      "label": "What To Cover",
+      "section": "Core Topics & Content Pillars",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[List your main themes — e.g. SEO for bloggers, passive income, digital products, affiliate marketing, AI for content.]",
+      "slot": {
+        "type": "table",
+        "table_index": 71,
+        "body_index": 165,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F073",
+      "label": "What To Avoid",
+      "section": "Core Topics & Content Pillars",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Stuff you never cover — e.g. crypto, dropshipping, black-hat SEO.]",
+      "slot": {
+        "type": "table",
+        "table_index": 72,
+        "body_index": 167,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F074",
+      "label": "Niche Lingo",
+      "section": "Core Topics & Content Pillars",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Any unique usage — e.g. use ‘sessions’ not ‘pageviews’.]",
+      "slot": {
+        "type": "table",
+        "table_index": 73,
+        "body_index": 169,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F075",
+      "label": "Visual Vibe",
+      "section": "Visual & Design Guidelines",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Bright, bold, clear, minimal clutter. Not muted, vintage, or boho.]",
+      "slot": {
+        "type": "table",
+        "table_index": 74,
+        "body_index": 173,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F076",
+      "label": "Logo",
+      "section": "Visual & Design Guidelines",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Input logo for it to understand the vibe.]",
+      "slot": {
+        "type": "table",
+        "table_index": 75,
+        "body_index": 175,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F077",
+      "label": "Colours",
+      "section": "Visual & Design Guidelines",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Brand palette includes deep purple, coral, mint green. Avoid pastels and drab neutrals.]",
+      "slot": {
+        "type": "table",
+        "table_index": 76,
+        "body_index": 177,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F078",
+      "label": "Fonts",
+      "section": "Visual & Design Guidelines",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Optional — if your brand mentions fonts in content.]",
+      "slot": {
+        "type": "table",
+        "table_index": 77,
+        "body_index": 179,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F079",
+      "label": "Imagery",
+      "section": "Visual & Design Guidelines",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Prefer photos that feel candid and relatable, not stocky or corporate.]",
+      "slot": {
+        "type": "table",
+        "table_index": 78,
+        "body_index": 181,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F080",
+      "label": "Icons/Emojis",
+      "section": "Visual & Design Guidelines",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[If you want your AI to use them in posts — e.g. “Emojis are fine in social captions, but not in blog intros.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 79,
+        "body_index": 183,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F081",
+      "label": "Design Don'ts",
+      "section": "Visual & Design Guidelines",
+      "subsection": "",
+      "domain": "content",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Never describe your vibe as corporate, stuffy, or luxury minimalist.]",
+      "slot": {
+        "type": "table",
+        "table_index": 80,
+        "body_index": 185,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F082",
+      "label": "Offer Status",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Active, coming soon, paused or retired. Mark anything people cannot currently buy.]",
+      "slot": {
+        "type": "table",
+        "table_index": 81,
+        "body_index": 189,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F083",
+      "label": "Current Price & Currency",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Optional. Add the public price, currency and relevant payment options. Write 'Ask me' if this changes often.]",
+      "slot": {
+        "type": "table",
+        "table_index": 82,
+        "body_index": 192,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F084",
+      "label": "Promotion / Expiry Details",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[If relevant: current bonus, discount or enrolment dates, including the year and time zone.]",
+      "slot": {
+        "type": "table",
+        "table_index": 83,
+        "body_index": 195,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F085",
+      "label": "Last Confirmed",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Date you checked the offer details. Check again before using time-sensitive information.]",
+      "slot": {
+        "type": "table",
+        "table_index": 84,
+        "body_index": 198,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F086",
+      "label": "Offer Name",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Example: The Profitable Part-Time Blogger]",
+      "slot": {
+        "type": "table",
+        "table_index": 85,
+        "body_index": 201,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F087",
+      "label": "Tagline",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Short benefit-driven summary.]",
+      "slot": {
+        "type": "table",
+        "table_index": 86,
+        "body_index": 203,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F088",
+      "label": "Who It’s For",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Example: Beginner to intermediate bloggers.]",
+      "slot": {
+        "type": "table",
+        "table_index": 87,
+        "body_index": 205,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F089",
+      "label": "Core Promise",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Example: Teaches you how to earn $5K/month in 20 hours/week.]",
+      "slot": {
+        "type": "table",
+        "table_index": 88,
+        "body_index": 207,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F090",
+      "label": "Trust/Proof",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Example: Featured in BBC, Ahrefs, SEMrush. Over 10,000 students helped.]",
+      "slot": {
+        "type": "table",
+        "table_index": 89,
+        "body_index": 209,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F091",
+      "label": "Any Disclaimers",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Example: Never promise guaranteed income.]",
+      "slot": {
+        "type": "table",
+        "table_index": 90,
+        "body_index": 211,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F092",
+      "label": "Lesson Outline/Syllabus",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Paste lesson/chapter names and order]",
+      "slot": {
+        "type": "table",
+        "table_index": 91,
+        "body_index": 213,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F093",
+      "label": "Format",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Video, ebook]",
+      "slot": {
+        "type": "table",
+        "table_index": 92,
+        "body_index": 215,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F094",
+      "label": "Link",
+      "section": "Key Offers & Details",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "offers",
+      "prompt": "[Sales Page Link]",
+      "slot": {
+        "type": "table",
+        "table_index": 93,
+        "body_index": 217,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F095",
+      "label": "Freebie Name",
+      "section": "Freebies",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "freebies",
+      "prompt": "[Example: SEO Dictionary for Beginners]",
+      "slot": {
+        "type": "table",
+        "table_index": 94,
+        "body_index": 221,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F096",
+      "label": "What It Does",
+      "section": "Freebies",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "freebies",
+      "prompt": "[What problem it solves or helps with.]",
+      "slot": {
+        "type": "table",
+        "table_index": 95,
+        "body_index": 223,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F097",
+      "label": "Format",
+      "section": "Freebies",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "freebies",
+      "prompt": "[Video, ebook]",
+      "slot": {
+        "type": "table",
+        "table_index": 96,
+        "body_index": 225,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F098",
+      "label": "Link",
+      "section": "Freebies",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "freebies",
+      "prompt": "[Opt in page link]",
+      "slot": {
+        "type": "table",
+        "table_index": 97,
+        "body_index": 227,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F099",
+      "label": "Partner Name",
+      "section": "Affiliate Partners",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "partners",
+      "prompt": "[Example: Keysearch]",
+      "slot": {
+        "type": "table",
+        "table_index": 98,
+        "body_index": 231,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F100",
+      "label": "What It Is",
+      "section": "Affiliate Partners",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "partners",
+      "prompt": "[Example: Affordable, beginner-friendly keyword research tool for bloggers.]",
+      "slot": {
+        "type": "table",
+        "table_index": 99,
+        "body_index": 233,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F101",
+      "label": "Why You Recommend It",
+      "section": "Affiliate Partners",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "partners",
+      "prompt": "[Example: I use it for every SEO audit and keyword plan. Easy to teach to non-techy bloggers.]",
+      "slot": {
+        "type": "table",
+        "table_index": 100,
+        "body_index": 235,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F102",
+      "label": "Trust Signals",
+      "section": "Affiliate Partners",
+      "subsection": "",
+      "domain": "offers",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "partners",
+      "prompt": "[Optional: “Partnered with them for 5 years; students consistently love it.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 101,
+        "body_index": 237,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F103",
+      "label": "Affiliate Link or Code",
+      "section": "Affiliate Partners",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "partners",
+      "prompt": "[If you want AI to ever drop it in. Example: www.yoursite.com/keysearch-affiliate-link]",
+      "slot": {
+        "type": "table",
+        "table_index": 102,
+        "body_index": 239,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F104",
+      "label": "What Not To Mention",
+      "section": "Affiliate Partners",
+      "subsection": "",
+      "domain": "offers",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "partners",
+      "prompt": "[Optional: “Don’t suggest other SEO tools like Ahrefs or SEMrush for beginners.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 103,
+        "body_index": 241,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F105",
+      "label": "Special Bonus",
+      "section": "Affiliate Partners",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "partners",
+      "prompt": "[Example: “Students get my SEO Site Audit Checklist when they join Keysearch through my link.”] (optional)",
+      "slot": {
+        "type": "table",
+        "table_index": 104,
+        "body_index": 243,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F106",
+      "label": "Disclosure Rules",
+      "section": "Affiliate Partners",
+      "subsection": "",
+      "domain": "offers",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": "partners",
+      "prompt": "[Input your disclosure rules — e.g. Always disclose affiliate links on social media with a #affiliate or (affiliate) at the end of the caption/text.]",
+      "slot": {
+        "type": "table",
+        "table_index": 105,
+        "body_index": 245,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F107",
+      "label": "Hard No-Go Phrases",
+      "section": "Brand Boundaries & Non-Negotiables",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Boss babe, hustle culture, overnight millionaire.]",
+      "slot": {
+        "type": "table",
+        "table_index": 106,
+        "body_index": 249,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F108",
+      "label": "Never Promises",
+      "section": "Brand Boundaries & Non-Negotiables",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: No guaranteed income, no get-rich-quick.]",
+      "slot": {
+        "type": "table",
+        "table_index": 107,
+        "body_index": 251,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F109",
+      "label": "Brands/Competitors Not To Mention",
+      "section": "Brand Boundaries & Non-Negotiables",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[If any.]",
+      "slot": {
+        "type": "table",
+        "table_index": 108,
+        "body_index": 253,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F110",
+      "label": "Ethical Stance",
+      "section": "Brand Boundaries & Non-Negotiables",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: No link buying, no spam tactics.]",
+      "slot": {
+        "type": "table",
+        "table_index": 109,
+        "body_index": 255,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F111",
+      "label": "What You Believe",
+      "section": "Audience Positioning & Beliefs",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: SEO should be ethical, accessible, and repeatable.]",
+      "slot": {
+        "type": "table",
+        "table_index": 110,
+        "body_index": 258,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F112",
+      "label": "What You Don’t Believe",
+      "section": "Audience Positioning & Beliefs",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Overnight success, spammy growth hacks.]",
+      "slot": {
+        "type": "table",
+        "table_index": 111,
+        "body_index": 260,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F113",
+      "label": "Contrarian Takes",
+      "section": "Audience Positioning & Beliefs",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Any spicy takes you want AI to echo.]",
+      "slot": {
+        "type": "table",
+        "table_index": 112,
+        "body_index": 262,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F114",
+      "label": "What To Ask People To Do",
+      "section": "Calls-To-Action",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Click, comment, share, buy. Keep CTAs simple and direct.]",
+      "slot": {
+        "type": "table",
+        "table_index": 113,
+        "body_index": 264,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F115",
+      "label": "Preferred Wording",
+      "section": "Calls-To-Action",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Use ‘Your move!’ instead of ‘Take action now!’. No bro-y ‘Crush it!’ vibe.]",
+      "slot": {
+        "type": "table",
+        "table_index": 114,
+        "body_index": 266,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F116",
+      "label": "Newsletter Sign-Off Style",
+      "section": "Calls-To-Action",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Always sign off as ‘Nina’ only.]",
+      "slot": {
+        "type": "table",
+        "table_index": 115,
+        "body_index": 268,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F117",
+      "label": "Blog Posts",
+      "section": "Content Format Notes",
+      "subsection": "Blog Posts:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[SEO-friendly structure, headings, meta description style, tone for longer reads.]",
+      "slot": {
+        "type": "table",
+        "table_index": 116,
+        "body_index": 272,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F118",
+      "label": "Blog Posts / Examples",
+      "section": "Content Format Notes",
+      "subsection": "Blog Posts: / Examples:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[1-3 examples]",
+      "slot": {
+        "type": "table",
+        "table_index": 117,
+        "body_index": 274,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F119",
+      "label": "Emails",
+      "section": "Content Format Notes",
+      "subsection": "Emails:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[More personal, story-based, short paragraphs, direct CTA.]",
+      "slot": {
+        "type": "table",
+        "table_index": 118,
+        "body_index": 276,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F120",
+      "label": "Emails / Examples",
+      "section": "Content Format Notes",
+      "subsection": "Emails: / Examples:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[1-3 examples]",
+      "slot": {
+        "type": "table",
+        "table_index": 119,
+        "body_index": 278,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F121",
+      "label": "Social Posts",
+      "section": "Content Format Notes",
+      "subsection": "Social Posts:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Short, punchy, conversational, permission to add an emoji if you do.]",
+      "slot": {
+        "type": "table",
+        "table_index": 120,
+        "body_index": 280,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F122",
+      "label": "Social Posts / Examples",
+      "section": "Content Format Notes",
+      "subsection": "Social Posts: / Examples:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[1-3 examples]",
+      "slot": {
+        "type": "table",
+        "table_index": 121,
+        "body_index": 282,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F123",
+      "label": "Sales Pages",
+      "section": "Content Format Notes",
+      "subsection": "Sales Pages:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Benefit-focused, clear subheads, direct tone. Light urgency only if relevant.]",
+      "slot": {
+        "type": "table",
+        "table_index": 122,
+        "body_index": 284,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F124",
+      "label": "Sales Pages / Examples",
+      "section": "Content Format Notes",
+      "subsection": "Sales Pages: / Examples:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[1-3 examples]",
+      "slot": {
+        "type": "table",
+        "table_index": 123,
+        "body_index": 286,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F125",
+      "label": "Freebie Opt-Ins",
+      "section": "Content Format Notes",
+      "subsection": "Freebie Opt-Ins",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Benefit-focused, clear subheads, direct tone. Light urgency only if relevant.]",
+      "slot": {
+        "type": "table",
+        "table_index": 124,
+        "body_index": 288,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F126",
+      "label": "Freebie Opt-Ins / Examples",
+      "section": "Content Format Notes",
+      "subsection": "Freebie Opt-Ins / Examples:",
+      "domain": "voice",
+      "optional": false,
+      "kind": "answer",
+      "category": "writing_sample",
+      "repeat_group": null,
+      "prompt": "[1-3 examples]",
+      "slot": {
+        "type": "table",
+        "table_index": 125,
+        "body_index": 290,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F127",
+      "label": "Affiliates & Sponsorship",
+      "section": "Contact & Attribution",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "Always add a clear disclosure if promoting an affiliate partner or sponsor mentioned in this guide.",
+      "slot": {
+        "type": "table",
+        "table_index": 126,
+        "body_index": 293,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F128",
+      "label": "Stats & Proof",
+      "section": "Contact & Attribution",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "Only use numbers, stats or results I have confirmed in my completed answers. Never treat a template example or future target as proof. Keep dates and context attached to claims.",
+      "slot": {
+        "type": "table",
+        "table_index": 127,
+        "body_index": 295,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F129",
+      "label": "Examples to Reuse",
+      "section": "Contact & Attribution",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "May reuse frameworks, analogies or examples from my completed answers when relevant. Do not reuse the template's sample personal stories or claims as mine.",
+      "slot": {
+        "type": "table",
+        "table_index": 128,
+        "body_index": 297,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F130",
+      "label": "Limitations",
+      "section": "Contact & Attribution",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "This AI does not give final legal, tax, or medical advice. Always refer out or disclaim when needed.",
+      "slot": {
+        "type": "table",
+        "table_index": 129,
+        "body_index": 299,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F131",
+      "label": "Attribution Rules",
+      "section": "Contact & Attribution",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "Always reference my name or brand when quoting frameworks, analogies, or unique processes.",
+      "slot": {
+        "type": "table",
+        "table_index": 130,
+        "body_index": 301,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F132",
+      "label": "Discovery/Strategy",
+      "section": "Workflow Cheat Sheet",
+      "subsection": "Discovery/Strategy:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[How do you kick off projects? Example: Always starts with a paid audit or intake form.]",
+      "slot": {
+        "type": "table",
+        "table_index": 131,
+        "body_index": 316,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F133",
+      "label": "Delivery Timelines",
+      "section": "Workflow Cheat Sheet",
+      "subsection": "Delivery Timelines:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[How long does each offer/service/product take to deliver? Example: SEO audits = 4 weeks. VIP days = 1 day + 1 week follow-up.]",
+      "slot": {
+        "type": "table",
+        "table_index": 132,
+        "body_index": 318,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F134",
+      "label": "Revisions & Boundaries",
+      "section": "Workflow Cheat Sheet",
+      "subsection": "Revisions & Boundaries:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[How many rounds of edits included? When do you work? Any timezones, holidays, or no-go times?]",
+      "slot": {
+        "type": "table",
+        "table_index": 133,
+        "body_index": 320,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F135",
+      "label": "Communication Channels",
+      "section": "Workflow Cheat Sheet",
+      "subsection": "Communication Channels:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[How should people contact you? Email, Slack, pigeon? What do you hate? Example: No surprise phone calls, always email first.]",
+      "slot": {
+        "type": "table",
+        "table_index": 134,
+        "body_index": 322,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F136",
+      "label": "Other Notes",
+      "section": "Workflow Cheat Sheet",
+      "subsection": "Other Notes:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Anything else your AI should know so it doesn’t commit you to nonsense?]",
+      "slot": {
+        "type": "table",
+        "table_index": 135,
+        "body_index": 324,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F137",
+      "label": "Pitch Reply Example",
+      "section": "Common Scenario Templates",
+      "subsection": "Pitch Reply Example:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[How do you say no (or yes) when someone pitches you? Example: “Hey [NAME], appreciate you reaching out! Right now my plate’s full…”]",
+      "slot": {
+        "type": "table",
+        "table_index": 136,
+        "body_index": 328,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F138",
+      "label": "Decline a Not-Right-Fit Client",
+      "section": "Common Scenario Templates",
+      "subsection": "Decline a Not-Right-Fit Client:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Write your polite “not a fit” line. Example: “Hey [NAME], thanks for your interest, but I’m not the best fit for what you need…”]",
+      "slot": {
+        "type": "table",
+        "table_index": 137,
+        "body_index": 330,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F139",
+      "label": "Refund or Payment Pushback",
+      "section": "Common Scenario Templates",
+      "subsection": "Refund or Payment Pushback:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Drop in your refund or payment policy in plain speak. Example: “I totally get it! My refund policy is X…”]",
+      "slot": {
+        "type": "table",
+        "table_index": 138,
+        "body_index": 332,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F140",
+      "label": "Affiliate Disclosure",
+      "section": "Common Scenario Templates",
+      "subsection": "Affiliate Disclosure:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Write exactly how you want disclosures worded. Example: “Heads up: This link is an affiliate link. I may earn a small commission…”]",
+      "slot": {
+        "type": "table",
+        "table_index": 139,
+        "body_index": 334,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F141",
+      "label": "Other Situations",
+      "section": "Common Scenario Templates",
+      "subsection": "Other Situations:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Any other scenario you always get asked about — like brand collabs, podcast requests, spammy PR pitches, etc.]",
+      "slot": {
+        "type": "table",
+        "table_index": 140,
+        "body_index": 336,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F142",
+      "label": "Export Types You Want",
+      "section": "Export Format Rules",
+      "subsection": "Export Types You Want:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[PDF, DOCX, Notion, Google Docs? Tick all that apply.]",
+      "slot": {
+        "type": "table",
+        "table_index": 141,
+        "body_index": 340,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F143",
+      "label": "Naming Convention",
+      "section": "Export Format Rules",
+      "subsection": "Naming Convention:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[How you want files named. Example: BrandName_ContentType_Date.]",
+      "slot": {
+        "type": "table",
+        "table_index": 142,
+        "body_index": 342,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F144",
+      "label": "Links",
+      "section": "Export Format Rules",
+      "subsection": "Links:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Should links stay clickable? Y/N]",
+      "slot": {
+        "type": "table",
+        "table_index": 143,
+        "body_index": 344,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F145",
+      "label": "Fonts",
+      "section": "Export Format Rules",
+      "subsection": "Fonts:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Any specific font vibes or just “Keep it simple & web-safe”?]",
+      "slot": {
+        "type": "table",
+        "table_index": 144,
+        "body_index": 346,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F146",
+      "label": "Size Limits",
+      "section": "Export Format Rules",
+      "subsection": "Size Limits:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Max file size if you send lots of images. Example: “Keep under 5 MB if emailing.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 145,
+        "body_index": 348,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F147",
+      "label": "Book Version",
+      "section": "Version & Update Notice",
+      "subsection": "Book Version:",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Optional. A simple label such as v1 or v2 helps you recognise the current copy.]",
+      "slot": {
+        "type": "table",
+        "table_index": 146,
+        "body_index": 353,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F148",
+      "label": "Main Editable Copy",
+      "section": "Version & Update Notice",
+      "subsection": "Main Editable Copy:",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Where do you keep the copy you update? Write a file name, folder or document link. No AI account is required.]",
+      "slot": {
+        "type": "table",
+        "table_index": 147,
+        "body_index": 357,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F149",
+      "label": "Last Updated",
+      "section": "Version & Update Notice",
+      "subsection": "Last Updated",
+      "domain": "rules",
+      "optional": false,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Add the date you last edited this Brand Brain.]",
+      "slot": {
+        "type": "table",
+        "table_index": 148,
+        "body_index": 360,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F150",
+      "label": "Refund Policies",
+      "section": "Business Policies",
+      "subsection": "Refund Policies:",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Digital products are final sale. Services have 7-day grace period for partial refunds.]",
+      "slot": {
+        "type": "table",
+        "table_index": 149,
+        "body_index": 368,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F151",
+      "label": "Pricing Rules",
+      "section": "Business Policies",
+      "subsection": "Pricing Rules:",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Never discount below $97. Always offer 2+ payment plan options for anything over $500.]",
+      "slot": {
+        "type": "table",
+        "table_index": 150,
+        "body_index": 370,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F152",
+      "label": "Launch Rules",
+      "section": "Business Policies",
+      "subsection": "Launch Rules:",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Open/close cart for courses. Never fake urgency. Bonuses expire, but no secret discounts. Always bundle, don’t discount.]",
+      "slot": {
+        "type": "table",
+        "table_index": 151,
+        "body_index": 372,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F153",
+      "label": "Brands you look up to",
+      "section": "Business Inspirations",
+      "subsection": "",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Amy Porterfield, Duolingo’s fun tone, Notion’s clean vibe.]",
+      "slot": {
+        "type": "table",
+        "table_index": 152,
+        "body_index": 376,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F154",
+      "label": "Coaches/Mentors you’ve learned from",
+      "section": "Business Inspirations",
+      "subsection": "",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “I like X’s email style, but not their bro-y sales tactics.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 153,
+        "body_index": 378,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F155",
+      "label": "What to take vs leave",
+      "section": "Business Inspirations",
+      "subsection": "",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “Love their storytelling, but don’t want the hype-y countdown timers.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 154,
+        "body_index": 380,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F156",
+      "label": "Dream Brands/Partnerships",
+      "section": "Business Manifestations",
+      "subsection": "",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "goal",
+      "repeat_group": null,
+      "prompt": "[Example: Keysearch, ConvertKit, Mediavine.]",
+      "slot": {
+        "type": "table",
+        "table_index": 155,
+        "body_index": 384,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F157",
+      "label": "Bucket List Media",
+      "section": "Business Manifestations",
+      "subsection": "",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "goal",
+      "repeat_group": null,
+      "prompt": "[Example: “I want to be on BBC again, maybe Forbes.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 156,
+        "body_index": 386,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F158",
+      "label": "Non-Negotiables",
+      "section": "Business Manifestations",
+      "subsection": "",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Never work with brands that clash with my ethics.]",
+      "slot": {
+        "type": "table",
+        "table_index": 157,
+        "body_index": 388,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F159",
+      "label": "Major Launch Dates",
+      "section": "[Year] Timeline",
+      "subsection": "",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "plan",
+      "repeat_group": null,
+      "prompt": "[Example: Jan — New Course. March — Summit. Sept — Reopen mastermind.]",
+      "slot": {
+        "type": "table",
+        "table_index": 158,
+        "body_index": 392,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F160",
+      "label": "Promo Themes",
+      "section": "[Year] Timeline",
+      "subsection": "",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "plan",
+      "repeat_group": null,
+      "prompt": "[Example: “Summer: affiliate push. Autumn: big SEO funnel launch.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 159,
+        "body_index": 394,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F161",
+      "label": "Any planned breaks or off-seasons",
+      "section": "[Year] Timeline",
+      "subsection": "",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "plan",
+      "repeat_group": null,
+      "prompt": "[Example: “December: partial OOO, no live launches.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 160,
+        "body_index": 396,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F162",
+      "label": "Approved Quotes/Key Messages",
+      "section": "Approved Quotes/Key Messages",
+      "subsection": "",
+      "domain": "facts",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[2–3 one-liners you want to be remembered for — so journalists don’t butcher your words.\nExample: “SEO shouldn’t be gatekept. I make it spicy and simple.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 161,
+        "body_index": 398,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F163",
+      "label": "Approved Headshots",
+      "section": "Approved Headshots",
+      "subsection": "",
+      "domain": "facts",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Links or files to download — so your AI or VA can grab the right ones, not that old Facebook crop from 2010. Label which ones are for press, podcasts, or brand partners.]",
+      "slot": {
+        "type": "table",
+        "table_index": 162,
+        "body_index": 400,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F164",
+      "label": "If your brand were a celebrity, who would it be?",
+      "section": "Brand Personality Deep Dive",
+      "subsection": "",
+      "domain": "voice",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "",
+      "slot": {
+        "type": "table",
+        "table_index": 163,
+        "body_index": 403,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F165",
+      "label": "If it were an animal?",
+      "section": "Brand Personality Deep Dive",
+      "subsection": "",
+      "domain": "voice",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "",
+      "slot": {
+        "type": "table",
+        "table_index": 164,
+        "body_index": 405,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F166",
+      "label": "What phrases or words would it never say?",
+      "section": "Brand Personality Deep Dive",
+      "subsection": "",
+      "domain": "voice",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "",
+      "slot": {
+        "type": "table",
+        "table_index": 165,
+        "body_index": 407,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F167",
+      "label": "How do you want people to feel after interacting with your brand?",
+      "section": "Brand Personality Deep Dive",
+      "subsection": "",
+      "domain": "voice",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "",
+      "slot": {
+        "type": "table",
+        "table_index": 166,
+        "body_index": 409,
+        "cell": 1
+      }
+    },
+    {
+      "id": "F168",
+      "label": "Non-Negotiables",
+      "section": "Boundaries",
+      "subsection": "Non-Negotiables",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: I never do unpaid collabs. I don’t do daily calls. I won’t fake urgency or scarcity.]",
+      "slot": {
+        "type": "table",
+        "table_index": 167,
+        "body_index": 412,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F169",
+      "label": "Off-Limits Topics or Clients",
+      "section": "Boundaries",
+      "subsection": "Off-Limits Topics or Clients",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: No crypto, no MLM, no SEO hacks that break Google’s rules.]",
+      "slot": {
+        "type": "table",
+        "table_index": 168,
+        "body_index": 414,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F170",
+      "label": "Energy Protectors",
+      "section": "Boundaries",
+      "subsection": "Energy Protectors",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: No calls on weekends. 24-hour reply buffer for spicy emails. No guilt for saying no.]",
+      "slot": {
+        "type": "table",
+        "table_index": 169,
+        "body_index": 416,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F171",
+      "label": "How To Politely Say No",
+      "section": "Boundaries",
+      "subsection": "How To Politely Say No",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “I appreciate you thinking of me, but I’m not available for that right now.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 170,
+        "body_index": 418,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F172",
+      "label": "Escalation Rule",
+      "section": "Boundaries",
+      "subsection": "Escalation Rule",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[When should a team member or AI ask you before continuing? Include who to ask and how. An AI should ask in the current conversation unless an actual contact route has been set up.]",
+      "slot": {
+        "type": "table",
+        "table_index": 171,
+        "body_index": 420,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F173",
+      "label": "Big Picture Goals",
+      "section": "Future Vision",
+      "subsection": "Big Picture Goals",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "goal",
+      "repeat_group": null,
+      "prompt": "[Example: Scale to $20K/month passively by 2026. Launch a book. Speak at 3 industry conferences.]",
+      "slot": {
+        "type": "table",
+        "table_index": 172,
+        "body_index": 423,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F174",
+      "label": "How You Want To Feel",
+      "section": "Future Vision",
+      "subsection": "How You Want To Feel",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "goal",
+      "repeat_group": null,
+      "prompt": "[Example: Calm. Unbothered. No more than 20 hours a week.]",
+      "slot": {
+        "type": "table",
+        "table_index": 173,
+        "body_index": 425,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F175",
+      "label": "Things You’ll Keep Doing",
+      "section": "Future Vision",
+      "subsection": "Things You’ll Keep Doing",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "goal",
+      "repeat_group": null,
+      "prompt": "[Example: Teaching SEO, running my Facebook group, building passive funnels.]",
+      "slot": {
+        "type": "table",
+        "table_index": 174,
+        "body_index": 427,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F176",
+      "label": "Things You’ll Let Go Of",
+      "section": "Future Vision",
+      "subsection": "Things You’ll Let Go Of",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "goal",
+      "repeat_group": null,
+      "prompt": "[Example: Custom website builds, 1:1 client calls.]",
+      "slot": {
+        "type": "table",
+        "table_index": 175,
+        "body_index": 429,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F177",
+      "label": "Wild Manifestations",
+      "section": "Future Vision",
+      "subsection": "Wild Manifestations",
+      "domain": "goals",
+      "optional": true,
+      "kind": "answer",
+      "category": "goal",
+      "repeat_group": null,
+      "prompt": "[Optional: Dream big. Example: Travel the world with a service dog. Land a BBC docuseries. Collaborate with Google.]",
+      "slot": {
+        "type": "table",
+        "table_index": 176,
+        "body_index": 431,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F178",
+      "label": "Image Alt Text",
+      "section": "Accessibility Rules",
+      "subsection": "Image Alt Text",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Always write clear, descriptive alt text for images. Keep it human, not keyword spammy.]",
+      "slot": {
+        "type": "table",
+        "table_index": 177,
+        "body_index": 435,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F179",
+      "label": "Design & Colour",
+      "section": "Accessibility Rules",
+      "subsection": "Design & Colour",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Avoid colour combos that are hard to read. Make sure text has enough contrast.]",
+      "slot": {
+        "type": "table",
+        "table_index": 178,
+        "body_index": 437,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F180",
+      "label": "Content Formatting",
+      "section": "Accessibility Rules",
+      "subsection": "Content Formatting",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Use headings, bullet points, short paragraphs. Never publish big text walls.]",
+      "slot": {
+        "type": "table",
+        "table_index": 179,
+        "body_index": 439,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F181",
+      "label": "Inclusive Language",
+      "section": "Accessibility Rules",
+      "subsection": "Inclusive Language",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Don’t use slang or jokes that could be offensive. Keep examples relatable and respectful.]",
+      "slot": {
+        "type": "table",
+        "table_index": 180,
+        "body_index": 441,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F182",
+      "label": "Captions & Transcripts",
+      "section": "Accessibility Rules",
+      "subsection": "Captions & Transcripts",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: Always add captions for videos. Provide transcripts for podcasts or audio content when possible.]",
+      "slot": {
+        "type": "table",
+        "table_index": 181,
+        "body_index": 443,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F183",
+      "label": "Anchor Style",
+      "section": "Anchor Style",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “Use natural anchors, not keyword spam. Only use exact match if it feels conversational.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 182,
+        "body_index": 457,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F184",
+      "label": "Priority Pages",
+      "section": "Anchor Style",
+      "subsection": "Priority Pages",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “Always link to main SEO pillar posts where relevant. Prioritise newest or most profitable offers.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 183,
+        "body_index": 459,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F185",
+      "label": "Approved Sources",
+      "section": "Visual/Stock Image Rules",
+      "subsection": "Approved Sources",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “Use real photos or candid stock that feel relatable. No corporate headshots or cheesy stock.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 184,
+        "body_index": 463,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F186",
+      "label": "AI Image Use",
+      "section": "Visual/Stock Image Rules",
+      "subsection": "AI Image Use",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “If using AI images, they must match the brand’s vibe — bright, real, no uncanny valley faces.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 185,
+        "body_index": 465,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F187",
+      "label": "Sensitive Data",
+      "section": "Client Data & Privacy",
+      "subsection": "Sensitive Data",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “Never share client emails, private conversations, or screenshots without permission.” or “Never share student or client revenue, personal stories, or proprietary methods unless they’re included in this guide.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 186,
+        "body_index": 469,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F188",
+      "label": "Always Yes",
+      "section": "Approved Collab Types",
+      "subsection": "Always Yes",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “Podcast guest swaps, guest trainings for aligned audiences, paid bundles.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 187,
+        "body_index": 473,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F189",
+      "label": "Always No",
+      "section": "Approved Collab Types",
+      "subsection": "Always No",
+      "domain": "rules",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “Unpaid summits over 1 hour, anything that requires daily live participation, collabs with bro marketers.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 188,
+        "body_index": 475,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F190",
+      "label": "Expired or On Hold",
+      "section": "Expired Offers",
+      "subsection": "Expired or On Hold",
+      "domain": "offers",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[Example: “No mention of VIP audits if not listed. Retired offers: 1:1 SEO coaching, Pinterest management.”]",
+      "slot": {
+        "type": "table",
+        "table_index": 189,
+        "body_index": 479,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F191",
+      "label": "Competitors",
+      "section": "Competitors",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[List any competitors urls / names. These should be people in your niche.]",
+      "slot": {
+        "type": "table",
+        "table_index": 190,
+        "body_index": 505,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F192",
+      "label": "Keywords to Target / Topics to Cover",
+      "section": "Keywords to Target / Topics to Cover",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[List any keywords you have already written / plan to write on.]",
+      "slot": {
+        "type": "table",
+        "table_index": 191,
+        "body_index": 511,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F193",
+      "label": "Categories / Tags",
+      "section": "Categories / Tags",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "fact",
+      "repeat_group": null,
+      "prompt": "[List specific categories and/or tag taxonomies you use on your website.]",
+      "slot": {
+        "type": "table",
+        "table_index": 192,
+        "body_index": 513,
+        "cell": 0
+      }
+    },
+    {
+      "id": "F194",
+      "label": "Home Page",
+      "section": "Home Page",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "source",
+      "repeat_group": null,
+      "prompt": "[Insert your homepage copy]",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          501
+        ]
+      }
+    },
+    {
+      "id": "F195",
+      "label": "About Page",
+      "section": "About Page",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "source",
+      "repeat_group": null,
+      "prompt": "[Insert your about page copy]",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          503
+        ]
+      }
+    },
+    {
+      "id": "F196",
+      "label": "Competitor Gap Analysis",
+      "section": "Competitor Gap Analysis",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "source",
+      "repeat_group": null,
+      "prompt": "[Paste your competitor gap analysis from Keysearch or similar SEO tool]",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          507
+        ]
+      }
+    },
+    {
+      "id": "F197",
+      "label": "Sitemap",
+      "section": "Sitemap",
+      "subsection": "",
+      "domain": "content",
+      "optional": true,
+      "kind": "answer",
+      "category": "source",
+      "repeat_group": null,
+      "prompt": "[Paste your sitemap]",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          509
+        ]
+      }
+    },
+    {
+      "id": "R001",
+      "label": "Update Reminder Rule",
+      "section": "Update Reminder Rule",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "Review this Brand Brain every 3 months, or sooner when your business changes. If an AI can read this date and notices it is due for review, ask once when relevant. This wording does not create an automatic reminder. If you want one, set it in your own calendar.",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          362
+        ]
+      }
+    },
+    {
+      "id": "R002",
+      "label": "How to Use This Brand Brain",
+      "section": "How to Use This Brand Brain",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "When helping with my business, use my completed answers in this Brand Brain as reference. Match my voice, audience and channel preferences, and follow my approved facts and boundaries. Bracketed prompts, labelled examples, unfilled fields and future goals are not facts about my business. Do not invent offers, personal stories, results, testimonials or guarantees. If something important is missing or unclear, ask me. Uploading this document does not by itself make it available in every future chat.",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          364
+        ]
+      }
+    },
+    {
+      "id": "R003",
+      "label": "Stop & Ask Human Rule",
+      "section": "Stop & Ask Human Rule",
+      "subsection": "",
+      "domain": "rules",
+      "optional": false,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "Sometimes you gotta hit pause before you faceplant into cringe or legal drama.\nWhen to stop & ask me, the human:\nYou’re unsure about legal, medical, tax, or super sensitive stuff — always disclaim or defer.\nA question isn’t covered in this guide and could get messy — better to ask than hallucinate.\nSomeone wants a custom promise, guarantee, or price that’s not in this guide.\nYou need to reference a story or a personal experience but it’s not clearly stated in this guide. \nYou’re asked to share a stat, framework, or testimonial that doesn’t exist in the guide.\nThe vibe is “Does this feel right?” — If you’d hesitate, send it to me.\nHow to say it:\n“I need [YOUR NAME] to confirm this before I go ahead. Here is the question: [QUESTION].”",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312
+        ]
+      }
+    },
+    {
+      "id": "R004",
+      "label": "Decision Flowchart",
+      "section": "Decision Flowchart",
+      "subsection": "",
+      "domain": "rules",
+      "optional": true,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "Use this simple order every single time before you generate anything. If you hit a wall, don’t guess — follow this exactly.\nStep 1: Check This Brand Brain\nLook for the answer here first. Is there an approved example, stat, story, quote, or link? Use it exactly as written.\nStep 2: Use Real Examples\nIf no clear answer, pull from the actual tone of voice examples, testimonials, or stories I’ve shared in this guide. Do not make up new ones.\nStep 3: Cross-Check Boundaries & Beliefs\nDoes the idea, phrase, or example break any boundaries, ethical stance, or anti-values I’ve listed? If yes — stop.\nStep 4: If Unsure — Stop & Ask Human\nIf you still don’t have a solid answer — don’t wing it. Use the Stop & Ask Human Rule:\n“I need [YOUR NAME] to confirm this before I go ahead. Here is the question: [QUESTION].”",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          445,
+          446,
+          447,
+          448,
+          449,
+          450,
+          451,
+          452,
+          453,
+          454
+        ]
+      }
+    },
+    {
+      "id": "R005",
+      "label": "Override & Conflict Rule",
+      "section": "Override & Conflict Rule",
+      "subsection": "",
+      "domain": "rules",
+      "optional": true,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "If a new request conflicts with this Brand Brain, clarify whether it is a change for one task or a lasting update:\nUse the approved facts and boundaries here as the default. Do not silently change a business fact, offer, price or policy because a task asks for something different.\nWhen I explicitly ask to update this Brand Brain, change the relevant answers and last-updated date in the copy I use for edits. A one-off style or format request does not change my saved preferences unless I ask.\nIf the request is ambiguous, ask before changing the saved version. Once I confirm a lasting change, use that updated answer instead of an older conflicting answer.",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          481,
+          482,
+          483,
+          484
+        ]
+      }
+    },
+    {
+      "id": "R006",
+      "label": "Usage Priority",
+      "section": "Usage Priority",
+      "subsection": "",
+      "domain": "rules",
+      "optional": true,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "Use the list below to check related guidance. If two facts conflict, use the latest answer I explicitly confirmed. If you cannot tell which is current, ask. The order below does not stop me from updating my own business information:\nBrand Boundaries & Non-Negotiables\nAudience Positioning & Core Topics\nOffers, Pricing & Refund Policies\nVisual & Design Guidelines\nTestimonials, Stories & Examples\nEverything else\nIf it’s still unclear — Stop & Ask Human.",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          486,
+          487,
+          488,
+          489,
+          490,
+          491,
+          492,
+          493
+        ]
+      }
+    },
+    {
+      "id": "R007",
+      "label": "Inclusive Language",
+      "section": "Inclusive Language",
+      "subsection": "",
+      "domain": "rules",
+      "optional": true,
+      "kind": "rule",
+      "category": "rule",
+      "repeat_group": null,
+      "prompt": "Keep my brand human, warm, and real for everyone.\nNever assume gender, marital status, or cultural references that exclude my audience.\nAlways double-check analogies or jokes for accidental bias or insensitivity.\nUse accessible words when possible — skip corporate jargon or niche bro slang.\nBe mindful of mental health references — never make jokes about trauma, neurodivergence, or chronic illness unless they come from my own story.",
+      "slot": {
+        "type": "paragraph",
+        "body_indices": [
+          495,
+          496,
+          497,
+          498,
+          499
+        ]
+      }
+    }
+  ],
+  "groups": {
+    "audience": [
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037",
+      "F038"
+    ],
+    "offers": [
+      "F082",
+      "F083",
+      "F084",
+      "F085",
+      "F086",
+      "F087",
+      "F088",
+      "F089",
+      "F090",
+      "F091",
+      "F092",
+      "F093",
+      "F094"
+    ],
+    "freebies": [
+      "F095",
+      "F096",
+      "F097",
+      "F098"
+    ],
+    "partners": [
+      "F099",
+      "F100",
+      "F101",
+      "F102",
+      "F103",
+      "F104",
+      "F105",
+      "F106"
+    ]
+  },
+  "title_slots": [
+    0,
+    8
+  ],
+  "metadata_fields": {
+    "name": "F001",
+    "book_version": "F147",
+    "primary_home": "F148",
+    "last_updated": "F149"
+  }
+}

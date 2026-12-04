@@ -1,0 +1,214 @@
+# Workbook field index
+
+This is the complete fixed field registry. Missing compact answers remain unanswered. F147/F148/F149 are generated from root metadata. Printed order below.
+
+- F001 | Brand Snapshot / Business Name | fact | MAIN | single
+- F002 | Brand Snapshot / Website | fact | MAIN | single
+- F003 | Brand Snapshot / Industry / Niche | fact | MAIN | single
+- F004 | Brand Snapshot / Your Mission | fact | MAIN | single
+- F005 | Brand Snapshot / Team Structure | fact | MAIN | single
+- F006 | Brand Snapshot / Office Hours/Time Zone | fact | MAIN | single
+- F007 | Brand Snapshot / Current Priorities | fact | MAIN | single
+- F008 | Brand Snapshot / Contact Info | fact | MAIN | single
+- F009 | Your Story / Your Story | fact | MAIN | single
+- F010 | Brand Story / Brand Story | fact | MAIN | single
+- F011 | Brand Story / Press | fact | MAIN | single
+- F012 | Brand Story / Testimonials | fact | MAIN | single
+- F013 | Bios (optional) / Bios (optional) | fact | optional | single
+- F014 | Brand Awareness / Key Reputation | fact | MAIN | single
+- F015 | Brand Awareness / Signature Strengths | fact | MAIN | single
+- F016 | Brand Awareness / Dream Press Features & Media | goal | MAIN | single
+- F017 | Brand Awareness / Community Recognition | fact | MAIN | single
+- F018 | Brand Awareness / Unique Social Proof | fact | MAIN | single
+- F019 | Brand Awareness / What You Never Want To Be Known For | fact | optional | single
+- F020 | Audience Avatar / Avatar Name | fact | MAIN | audience
+- F021 | Audience Avatar / Age Range | fact | MAIN | audience
+- F022 | Audience Avatar / Demographics/Psychographics | fact | MAIN | audience
+- F023 | Audience Avatar / Location | fact | MAIN | audience
+- F024 | Audience Avatar / Occupation & Income | fact | MAIN | audience
+- F025 | Audience Avatar / Education Level | fact | MAIN | audience
+- F026 | Audience Avatar / Marital/Family Status | fact | MAIN | audience
+- F027 | Audience Avatar / Values & Beliefs | fact | MAIN | audience
+- F028 | Audience Avatar / Goals & Desires | fact | MAIN | audience
+- F029 | Audience Avatar / Top Challenges/Pain Points | fact | MAIN | audience
+- F030 | Audience Avatar / Fears | fact | MAIN | audience
+- F031 | Audience Avatar / What They Hate | fact | MAIN | audience
+- F032 | Audience Avatar / Language & Tone That Works | fact | MAIN | audience
+- F033 | Audience Avatar / How Savvy They Are in This Niche | fact | MAIN | audience
+- F034 | Audience Avatar / How They Make Decisions | fact | MAIN | audience
+- F035 | Audience Avatar / Where They Hang Out Online | fact | MAIN | audience
+- F036 | Audience Avatar / Where They Shop or Invest | fact | MAIN | audience
+- F037 | Audience Avatar / Fun Hooks | fact | optional | audience
+- F038 | Audience Avatar / Describe your ideal customer’s day before they find you | fact | MAIN | audience
+- F039 | Client Fit / Red Flags / Perfect-Fit Client | fact | MAIN | single
+- F040 | Client Fit / Red Flags / Instant Nos | fact | MAIN | single
+- F041 | Client Fit / Red Flags / Soft Nos | fact | MAIN | single
+- F042 | Brand Voice & Tone / 3–5 Words That Describe It | fact | MAIN | single
+- F043 | Brand Voice & Tone / Always Do | fact | MAIN | single
+- F044 | Brand Voice & Tone / Never Do | fact | MAIN | single
+- F045 | Brand Voice & Tone / Signature Phrases & Slang | fact | MAIN | single
+- F046 | Brand Voice & Tone / Words & Phrases To Avoid | fact | MAIN | single
+- F047 | Brand Voice & Tone / Jokes You Love | fact | MAIN | single
+- F048 | Brand Voice & Tone / Fave Emojis | fact | MAIN | single
+- F049 | Brand Voice & Tone / Swearing | fact | MAIN | single
+- F050 | Brand Voice & Tone / Tone of Voice Example / Blog | writing_sample | MAIN | single
+- F051 | Brand Voice & Tone / Tone of Voice Example / Social Media | writing_sample | MAIN | single
+- F052 | Brand Voice & Tone / Tone of Voice Example / Email | writing_sample | MAIN | single
+- F053 | Brand Voice & Tone / Tone of Voice Example / Audio/Video | writing_sample | MAIN | single
+- F054 | Brand Voice & Tone / Tone of Voice Example / Other | writing_sample | MAIN | single
+- F055 | Brand Style Rules / Spelling | fact | MAIN | single
+- F056 | Brand Style Rules / Numbers | fact | MAIN | single
+- F057 | Brand Style Rules / Punctuation | fact | MAIN | single
+- F058 | Brand Style Rules / Grammar | fact | MAIN | single
+- F059 | Brand Style Rules / Capitalisation | fact | MAIN | single
+- F060 | Brand Style Rules / Formatting | fact | MAIN | single
+- F061 | Brand Style Rules / Sign-Offs | fact | MAIN | single
+- F062 | Brand Style Rules / Units & Measurements | fact | MAIN | single
+- F063 | Brand Style Rules / Quotes & Referencing | fact | MAIN | single
+- F064 | Brand Style Rules / Point Of View | fact | MAIN | single
+- F065 | Brand Style Rules / Sensitive Topics | fact | MAIN | single
+- F066 | Brand Personality / Character To Emulate | fact | MAIN | single
+- F067 | Brand Personality / Handling Disagreement | fact | MAIN | single
+- F068 | Brand Personality / Handling Mistakes | fact | MAIN | single
+- F069 | Signature Analogies & Examples / Favourite Analogies | fact | MAIN | single
+- F070 | Signature Analogies & Examples / Pop Culture References | fact | optional | single
+- F071 | Signature Analogies & Examples / Permission | fact | MAIN | single
+- F072 | Core Topics & Content Pillars / What To Cover | fact | MAIN | single
+- F073 | Core Topics & Content Pillars / What To Avoid | fact | MAIN | single
+- F074 | Core Topics & Content Pillars / Niche Lingo | fact | MAIN | single
+- F075 | Visual & Design Guidelines / Visual Vibe | fact | MAIN | single
+- F076 | Visual & Design Guidelines / Logo | fact | MAIN | single
+- F077 | Visual & Design Guidelines / Colours | fact | MAIN | single
+- F078 | Visual & Design Guidelines / Fonts | fact | optional | single
+- F079 | Visual & Design Guidelines / Imagery | fact | MAIN | single
+- F080 | Visual & Design Guidelines / Icons/Emojis | fact | MAIN | single
+- F081 | Visual & Design Guidelines / Design Don'ts | fact | MAIN | single
+- F082 | Key Offers & Details / Offer Status | fact | MAIN | offers
+- F083 | Key Offers & Details / Current Price & Currency | fact | optional | offers
+- F084 | Key Offers & Details / Promotion / Expiry Details | fact | MAIN | offers
+- F085 | Key Offers & Details / Last Confirmed | fact | MAIN | offers
+- F086 | Key Offers & Details / Offer Name | fact | MAIN | offers
+- F087 | Key Offers & Details / Tagline | fact | MAIN | offers
+- F088 | Key Offers & Details / Who It’s For | fact | MAIN | offers
+- F089 | Key Offers & Details / Core Promise | fact | MAIN | offers
+- F090 | Key Offers & Details / Trust/Proof | fact | MAIN | offers
+- F091 | Key Offers & Details / Any Disclaimers | fact | MAIN | offers
+- F092 | Key Offers & Details / Lesson Outline/Syllabus | fact | MAIN | offers
+- F093 | Key Offers & Details / Format | fact | MAIN | offers
+- F094 | Key Offers & Details / Link | fact | MAIN | offers
+- F095 | Freebies / Freebie Name | fact | MAIN | freebies
+- F096 | Freebies / What It Does | fact | MAIN | freebies
+- F097 | Freebies / Format | fact | MAIN | freebies
+- F098 | Freebies / Link | fact | MAIN | freebies
+- F099 | Affiliate Partners / Partner Name | fact | MAIN | partners
+- F100 | Affiliate Partners / What It Is | fact | MAIN | partners
+- F101 | Affiliate Partners / Why You Recommend It | fact | MAIN | partners
+- F102 | Affiliate Partners / Trust Signals | fact | optional | partners
+- F103 | Affiliate Partners / Affiliate Link or Code | fact | MAIN | partners
+- F104 | Affiliate Partners / What Not To Mention | fact | optional | partners
+- F105 | Affiliate Partners / Special Bonus | fact | MAIN | partners
+- F106 | Affiliate Partners / Disclosure Rules | fact | MAIN | partners
+- F107 | Brand Boundaries & Non-Negotiables / Hard No-Go Phrases | fact | MAIN | single
+- F108 | Brand Boundaries & Non-Negotiables / Never Promises | fact | MAIN | single
+- F109 | Brand Boundaries & Non-Negotiables / Brands/Competitors Not To Mention | fact | MAIN | single
+- F110 | Brand Boundaries & Non-Negotiables / Ethical Stance | fact | MAIN | single
+- F111 | Audience Positioning & Beliefs / What You Believe | fact | MAIN | single
+- F112 | Audience Positioning & Beliefs / What You Don’t Believe | fact | MAIN | single
+- F113 | Audience Positioning & Beliefs / Contrarian Takes | fact | MAIN | single
+- F114 | Calls-To-Action / What To Ask People To Do | fact | MAIN | single
+- F115 | Calls-To-Action / Preferred Wording | fact | MAIN | single
+- F116 | Calls-To-Action / Newsletter Sign-Off Style | fact | MAIN | single
+- F117 | Content Format Notes / Blog Posts | fact | MAIN | single
+- F118 | Content Format Notes / Blog Posts / Examples | writing_sample | MAIN | single
+- F119 | Content Format Notes / Emails | fact | MAIN | single
+- F120 | Content Format Notes / Emails / Examples | writing_sample | MAIN | single
+- F121 | Content Format Notes / Social Posts | fact | MAIN | single
+- F122 | Content Format Notes / Social Posts / Examples | writing_sample | MAIN | single
+- F123 | Content Format Notes / Sales Pages | fact | MAIN | single
+- F124 | Content Format Notes / Sales Pages / Examples | writing_sample | MAIN | single
+- F125 | Content Format Notes / Freebie Opt-Ins | fact | MAIN | single
+- F126 | Content Format Notes / Freebie Opt-Ins / Examples | writing_sample | MAIN | single
+- F127 | Contact & Attribution / Affiliates & Sponsorship | rule | MAIN | single
+- F128 | Contact & Attribution / Stats & Proof | rule | MAIN | single
+- F129 | Contact & Attribution / Examples to Reuse | rule | MAIN | single
+- F130 | Contact & Attribution / Limitations | rule | MAIN | single
+- F131 | Contact & Attribution / Attribution Rules | rule | MAIN | single
+- R003 | Stop & Ask Human Rule / Stop & Ask Human Rule | rule | MAIN | single
+- F132 | Workflow Cheat Sheet / Discovery/Strategy | fact | MAIN | single
+- F133 | Workflow Cheat Sheet / Delivery Timelines | fact | MAIN | single
+- F134 | Workflow Cheat Sheet / Revisions & Boundaries | fact | MAIN | single
+- F135 | Workflow Cheat Sheet / Communication Channels | fact | MAIN | single
+- F136 | Workflow Cheat Sheet / Other Notes | fact | MAIN | single
+- F137 | Common Scenario Templates / Pitch Reply Example | fact | MAIN | single
+- F138 | Common Scenario Templates / Decline a Not-Right-Fit Client | fact | MAIN | single
+- F139 | Common Scenario Templates / Refund or Payment Pushback | fact | MAIN | single
+- F140 | Common Scenario Templates / Affiliate Disclosure | fact | MAIN | single
+- F141 | Common Scenario Templates / Other Situations | fact | MAIN | single
+- F142 | Export Format Rules / Export Types You Want | fact | MAIN | single
+- F143 | Export Format Rules / Naming Convention | fact | MAIN | single
+- F144 | Export Format Rules / Links | fact | MAIN | single
+- F145 | Export Format Rules / Fonts | fact | MAIN | single
+- F146 | Export Format Rules / Size Limits | fact | MAIN | single
+- F147 | Version & Update Notice / Book Version | fact | optional | single
+- F148 | Version & Update Notice / Main Editable Copy | fact | MAIN | single
+- F149 | Version & Update Notice / Last Updated | fact | MAIN | single
+- R001 | Update Reminder Rule / Update Reminder Rule | rule | MAIN | single
+- R002 | How to Use This Brand Brain / How to Use This Brand Brain | rule | MAIN | single
+- F150 | Business Policies / Refund Policies | fact | optional | single
+- F151 | Business Policies / Pricing Rules | fact | optional | single
+- F152 | Business Policies / Launch Rules | fact | optional | single
+- F153 | Business Inspirations / Brands you look up to | fact | optional | single
+- F154 | Business Inspirations / Coaches/Mentors you’ve learned from | fact | optional | single
+- F155 | Business Inspirations / What to take vs leave | fact | optional | single
+- F156 | Business Manifestations / Dream Brands/Partnerships | goal | optional | single
+- F157 | Business Manifestations / Bucket List Media | goal | optional | single
+- F158 | Business Manifestations / Non-Negotiables | fact | optional | single
+- F159 | [Year] Timeline / Major Launch Dates | plan | optional | single
+- F160 | [Year] Timeline / Promo Themes | plan | optional | single
+- F161 | [Year] Timeline / Any planned breaks or off-seasons | plan | optional | single
+- F162 | Approved Quotes/Key Messages / Approved Quotes/Key Messages | fact | optional | single
+- F163 | Approved Headshots / Approved Headshots | fact | optional | single
+- F164 | Brand Personality Deep Dive / If your brand were a celebrity, who would it be? | fact | optional | single
+- F165 | Brand Personality Deep Dive / If it were an animal? | fact | optional | single
+- F166 | Brand Personality Deep Dive / What phrases or words would it never say? | fact | optional | single
+- F167 | Brand Personality Deep Dive / How do you want people to feel after interacting with your brand? | fact | optional | single
+- F168 | Boundaries / Non-Negotiables | fact | optional | single
+- F169 | Boundaries / Off-Limits Topics or Clients | fact | optional | single
+- F170 | Boundaries / Energy Protectors | fact | optional | single
+- F171 | Boundaries / How To Politely Say No | fact | optional | single
+- F172 | Boundaries / Escalation Rule | fact | optional | single
+- F173 | Future Vision / Big Picture Goals | goal | optional | single
+- F174 | Future Vision / How You Want To Feel | goal | optional | single
+- F175 | Future Vision / Things You’ll Keep Doing | goal | optional | single
+- F176 | Future Vision / Things You’ll Let Go Of | goal | optional | single
+- F177 | Future Vision / Wild Manifestations | goal | optional | single
+- F178 | Accessibility Rules / Image Alt Text | fact | optional | single
+- F179 | Accessibility Rules / Design & Colour | fact | optional | single
+- F180 | Accessibility Rules / Content Formatting | fact | optional | single
+- F181 | Accessibility Rules / Inclusive Language | fact | optional | single
+- F182 | Accessibility Rules / Captions & Transcripts | fact | optional | single
+- R004 | Decision Flowchart / Decision Flowchart | rule | optional | single
+- F183 | Anchor Style / Anchor Style | fact | optional | single
+- F184 | Anchor Style / Priority Pages | fact | optional | single
+- F185 | Visual/Stock Image Rules / Approved Sources | fact | optional | single
+- F186 | Visual/Stock Image Rules / AI Image Use | fact | optional | single
+- F187 | Client Data & Privacy / Sensitive Data | fact | optional | single
+- F188 | Approved Collab Types / Always Yes | fact | optional | single
+- F189 | Approved Collab Types / Always No | fact | optional | single
+- F190 | Expired Offers / Expired or On Hold | fact | optional | single
+- R005 | Override & Conflict Rule / Override & Conflict Rule | rule | optional | single
+- R006 | Usage Priority / Usage Priority | rule | optional | single
+- R007 | Inclusive Language / Inclusive Language | rule | optional | single
+- F194 | Home Page / Home Page | source | optional | single
+- F195 | About Page / About Page | source | optional | single
+- F191 | Competitors / Competitors | fact | optional | single
+- F196 | Competitor Gap Analysis / Competitor Gap Analysis | source | optional | single
+- F197 | Sitemap / Sitemap | source | optional | single
+- F192 | Keywords to Target / Topics to Cover / Keywords to Target / Topics to Cover | fact | optional | single
+- F193 | Categories / Tags / Categories / Tags | fact | optional | single
+
+Repeated groups (each entity has all fields in its group):
+- audience: F020, F021, F022, F023, F024, F025, F026, F027, F028, F029, F030, F031, F032, F033, F034, F035, F036, F037, F038
+- offers: F082, F083, F084, F085, F086, F087, F088, F089, F090, F091, F092, F093, F094
+- freebies: F095, F096, F097, F098
+- partners: F099, F100, F101, F102, F103, F104, F105, F106
