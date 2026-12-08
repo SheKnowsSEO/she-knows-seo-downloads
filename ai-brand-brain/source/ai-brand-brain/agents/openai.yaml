@@ -1,0 +1,14 @@
+interface:
+  display_name: ai brand brain
+  short_description: Build, import, use and update your personal AI Brand Brain for
+    business writing and decisions, with confirmed brand facts, voice, audience, offers
+    and an editable workbook.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
