@@ -1,32 +1,40 @@
 # AI Brand Brain
 
-[Download for ChatGPT](https://raw.githubusercontent.com/SheKnowsSEO/she-knows-seo-downloads/main/ai-brand-brain/ai-brand-brain.zip) · [Download for Claude](https://raw.githubusercontent.com/SheKnowsSEO/she-knows-seo-downloads/main/ai-brand-brain/ai-brand-brain.skill) · [Download the editable blank book](https://raw.githubusercontent.com/SheKnowsSEO/she-knows-seo-downloads/main/ai-brand-brain/source/ai-brand-brain/source-book.docx)
+Course edition: 8 December 2026. Method 0.3.7. Every student starts with a blank workbook and answer version 0.
 
-Pick the AI where you want to make your edits. The two downloads contain the same blank skill. Once you add your own answers, keep the completed book and personal installer together in Documents → My Brand Brain. Your AI uses a working copy.
+## Downloads
 
-### If you want to fill in the book yourself
+- [Make a copy of the editable Google Docs workbook](https://docs.google.com/document/d/189Xw3a7LphLHSHqw-RZxa3s6FXtYSU_XRAcoIJ8j8lU/copy)
+- [Download the ChatGPT skill ZIP](https://raw.githubusercontent.com/SheKnowsSEO/she-knows-seo-downloads/main/ai-brand-brain/ai-brand-brain.zip)
+- [Download the Claude skill ZIP](https://raw.githubusercontent.com/SheKnowsSEO/she-knows-seo-downloads/main/ai-brand-brain/ai-brand-brain.zip) (or the [.skill file](https://raw.githubusercontent.com/SheKnowsSEO/she-knows-seo-downloads/main/ai-brand-brain/ai-brand-brain.skill) when your upload menu requests that extension)
+- [Download the blank master folder starter ZIP](https://raw.githubusercontent.com/SheKnowsSEO/she-knows-seo-downloads/main/ai-brand-brain/my-brand-brain-starter.zip) (optional; do not use it to overwrite a completed Brand Brain)
 
-Download the editable book and save your own copy. Use the [guide to each section](source/ai-brand-brain/section-guide.md) whenever you get stuck. You can finish the whole book this way. When you want AI to use your answers, install the skill, attach your filled book and say “Import my answers. Show me anything uncertain or left over from the examples before we save.”
+The installed skill is the workflow. Your completed Brand Brain is your business context and belongs in a private master folder you own, not inside the installed skill.
 
-### If you want to talk it out
+## Choose your route
 
-1. Download the file for your AI. Leave it zipped.
-2. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer** and select the ZIP. In Claude, open **Plugins → Add → Upload plugin** if that’s the menu you see. It accepts the .skill file and previews its name before you click **Upload**. Some accounts show the upload control under **Customize → Skills**. Enable your personal copy. If either AI finds an existing personal Brand Brain, keep it and back it up before replacing anything.
-3. Start a chat and say “Use AI Brand Brain. Interview me one question at a time. Start with the first section and help me save our progress.”
-4. When you pause, finish the save in your account and check the answer version in a fresh chat. Keep a dated personal download.
+**Fill it in yourself:** Make your own Google Doc copy. Complete the workbook and mark anything uncertain for review. Download your completed document, attach it in your installed Brand Brain skill chat, and ask it to import your answers. Check anything uncertain and approve the final review.
 
-### When you finish either route
+**Talk it out with AI:** Leave the skill file zipped. Upload it using your AI's skill installation menu, open it in a fresh chat, and say: "Help me fill in my Brand Brain in order. Please ask me 1 question at a time." Save draft checkpoints as needed.
 
-Approve the final review. The skill will offer your personal download, show you how to save and unzip it, and help you choose a setup. Most buyers only need one folder and the AI they already use. If you filled in your own Google Doc, you can keep editing that Doc and keep the dated download in your folder.
+## Connect your completed Brand Brain
 
-### When you want to use it or update it
+Use the skill to export your completed and reviewed AI readable folder. Choose 1 private master location on your computer, Google Drive or GitHub. Keep the folder structure intact, connect your AI to that exact location, and save the retrieval instruction in persistent account preferences.
 
-Try “Use my Brand Brain to draft a newsletter using a confirmed offer and my saved writing sample.” For a lasting edit, ask it to update the same personal skill. Complete any Update or Replace step it shows and save the new download back to your folder. If you edit the book directly, import the revised book into the skill before relying on its answers. Open a fresh chat and ask for the changed fact without giving the answer. If you use two accounts, move your latest personal copy across and check it there too. The public download always starts blank.
+Test access in a fresh normal chat using a specific current business fact or offer. Check which files it actually read. If access fails, fix the connection or use explicit invocation where automatic retrieval isn't supported.
 
-If your account lacks Skills, attach your current editable book to the chat where you want to use it and update your own main file. [ChatGPT availability](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [Claude availability and setup](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
+For lasting changes, update the same master and verify the saved source. For temporary changes, tell your AI not to update the Brand Brain.
 
-### Look inside
+## Human readable workbook
 
-[How the skill works](source/ai-brand-brain/SKILL.md) · [Where to keep your answers](source/ai-brand-brain/platform-setup.md) · [All starter files](source/ai-brand-brain)
+In the same skill chat, ask for your reviewed answers in the original editable Word workbook and PDF. Check the generated files. If PDF rendering isn't available, export the Word document to PDF in your document editor. The human readable book is a snapshot, not a second source of truth.
 
-Course edition 4 December 2026. Method 0.3.5. Each buyer starts at answer version 0.
+## Help
+
+- [How the skill works](source/ai-brand-brain/SKILL.md)
+- [Storage and setup](source/ai-brand-brain/platform-setup.md)
+- [Using and updating your Brand Brain](source/ai-brand-brain/use-and-update.md)
+- [ChatGPT skill availability](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+- [Claude skill setup](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
+
+Follow the AI Brand Brain course for the full video walkthroughs.
