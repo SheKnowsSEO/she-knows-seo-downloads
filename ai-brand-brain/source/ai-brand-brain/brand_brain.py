@@ -16,6 +16,7 @@ import subprocess
 import sys
 import tempfile
 import zipfile
+import uuid
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -362,7 +363,7 @@ def references(data):
         if not any(r['status']=='confirmed' and fields[r['field_id']]['domain']==domain for r in data['records']):
             pages[domain] += 'No buyer-confirmed answers in this section yet. Ask when needed; do not use template examples.\n'
     index = '# Current Brand Brain\n\n' + head + '\nPrimary editing home: ' + data['primary_home'] + '\n\n'
-    index += 'Read this version and the relevant reference files for each task. All generated reference files must show this same answer version. If copies differ, stop and reconcile the canonical brand-data.json. A conversation draft or download does not prove an installed skill has been updated.\n\n'
+    index += 'Read this version and the relevant reference files for each task. All generated reference files must show this same answer version. If copies differ, stop and reconcile the canonical brand-data.json. A conversation draft or download does not prove the external master has been updated.\n\n'
     index += '\n'.join('- ' + d + '.md' for d in DOMAINS) + '\n\n'
     active = [(e,confirmed(data,'F086',e)) for e in entities(data,'offers',True) if offer_state(data,e)=='active' and confirmed(data,'F086',e)]
     index += '## Currently active offers\n\n' + ('\n'.join('- '+name+' ['+eid+']' for eid,name in active) if active else 'None confirmed as active yet.') + '\n'
@@ -642,51 +643,106 @@ def export(data, directory, want_pdf=False, final=False, target='standard'):
     with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted((out/'ai-brand-brain').iterdir()):
             if p.is_file(): z.write(p,'ai-brand-brain/'+p.name)
-    shutil.copyfile(archive,out/(stem+'.zip'))
-    pdf_path = None
-    pdf_issue = None
+    if target=='standard':
+        # The buyer owns a portable master, not a personalised installed skill.
+        master=out/'My Brand Brain'
+        if master.exists(): raise ValueError('Choose a new export directory; existing master was not overwritten.')
+        master.mkdir()
+        folder_sync(data,master)
+        write(master/'START HERE.md', '''# My Brand Brain
+This private master is the sole live answer store. Keep it in a local folder, private Google Drive folder or private GitHub repository. Connect the exact location and save the locator and retrieval instruction in your AI's persistent account preferences. Read Reference/brand-index.md and relevant current references for routine business tasks. For lasting changes, use Method/brand_brain.py folder-save with current version/hash and a confirmed patch; verify readback. Never use this ZIP as an installed personalised skill. See Method/platform-setup.md.
+''')
+        method=master/'Method';method.mkdir()
+        for name in ('SKILL.md','brand_brain.py','field-map.json','field-index.md','source-book.docx','book-fields.md','interview.md','data-format.md','saving-and-exports.md','platform-setup.md','use-and-update.md','section-guide.md'):
+            shutil.copyfile(ROOT/name,method/name)
+        with zipfile.ZipFile(out/(stem+'.zip'),'w',zipfile.ZIP_DEFLATED) as z:
+            for p in sorted(master.rglob('*')):
+                if p.is_file(): z.write(p,p.relative_to(out).as_posix())
+        archive.unlink()
+    else:
+        shutil.copyfile(archive,out/(stem+'.zip'))
+    pdf_path=None
+    pdf_warning=None
     if want_pdf:
-        office = shutil.which('soffice') or shutil.which('libreoffice')
+        office=shutil.which('soffice') or shutil.which('libreoffice')
+        if not office: pdf_warning='PDF conversion unavailable. Use the exact completed DOCX in a supported PDF renderer; do not claim PDF generated.'
         if office:
-            with tempfile.TemporaryDirectory(prefix='brand-brain-lo-') as temp:
-                temp_dir = pathlib.Path(temp)
-                cmd = [office, '-env:UserInstallation=' + (temp_dir/'user').as_uri(),
-                       '--headless', '--convert-to', 'pdf', '--outdir', temp, str(docx.resolve())]
-                try:
-                    subprocess.run(cmd, check=True, timeout=90, capture_output=True)
-                    rendered_pdf = temp_dir / (stem + '.pdf')
-                    if rendered_pdf.read_bytes().startswith(b'%PDF'):
-                        pdf_path = out / rendered_pdf.name
-                        shutil.move(str(rendered_pdf), pdf_path)
-                    else:
-                        pdf_issue = 'The renderer returned an invalid PDF.'
-                except (OSError, subprocess.SubprocessError):
-                    pdf_issue = 'The PDF renderer could not produce the file.'
-        else:
-            pdf_issue = 'PDF conversion is unavailable here.'
+            with tempfile.TemporaryDirectory(prefix='brand-brain-lo-') as profile:
+                cmd=[office,'-env:UserInstallation='+pathlib.Path(profile).as_uri(),'--headless','--convert-to','pdf','--outdir',str(out.resolve()),str(docx.resolve())]
+                try: subprocess.run(cmd,check=True,timeout=90,capture_output=True)
+                except subprocess.SubprocessError:
+                    pdf_warning='PDF conversion failed. Use a supported DOCX renderer; PDF not verified.'
+            if not pdf_warning:
+                pdf_path=out/(stem+'.pdf')
+                if not pdf_path.exists() or not pdf_path.read_bytes().startswith(b'%PDF'):
+                    pdf_warning='PDF output was not created';pdf_path=None
     rendered={(r['field_id'],r['entity_id']):r['value'] for r in import_book(docx,data)['changes']}
     mismatches=[record_key(r['field_id'],r['entity_id']) for r in data['records'] if r['status']=='confirmed' and rendered.get((r['field_id'],r['entity_id']))!=r['value']]
     if mismatches:raise ValueError('Generated Word book differs from saved answers: '+', '.join(mismatches))
-    payload=[out/(stem+ext) for ext in ['.docx','.md','.html','.json','.skill','.zip']]+([pdf_path] if pdf_path else [])
-    manifest={'target':target,'status':'FINAL' if final else 'DRAFT','workflow':workflow(data),'brand':data['name'],'brand_id':data['brand_id'],'version':data['version'],'updated_at':data['updated_at'],'data_hash':digest(data),'docx_confirmed_values_verified':sum(r['status']=='confirmed' for r in data['records']),'pdf_generated':bool(pdf_path),'pdf_content_and_link_verification':'Required separately' if pdf_path else 'Not generated','files':[]}
-    if pdf_issue:
-        manifest['pdf_issue'] = pdf_issue + ' Open the filled Word workbook and save it as PDF.'
+    payload=[out/(stem+ext) for ext in (['.docx','.md','.html','.json','.zip']+(['.skill'] if target=='gemini-chat' else []))]+([pdf_path] if pdf_path else [])
+    manifest={'target':target,'status':'FINAL' if final else 'DRAFT','workflow':workflow(data),'brand':data['name'],'brand_id':data['brand_id'],'version':data['version'],'updated_at':data['updated_at'],'data_hash':digest(data),'docx_confirmed_values_verified':sum(r['status']=='confirmed' for r in data['records']),'pdf_generated':bool(pdf_path),'pdf_warning':pdf_warning,'pdf_content_and_link_verification':'Required separately' if pdf_path else 'Not generated','files':[]}
     for p in payload:
         manifest['files'].append({'name':p.name,'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
     write(out/'export-manifest.json',manifest)
     owner=out/(stem+'-owner-download.zip')
     with zipfile.ZipFile(owner,'w',zipfile.ZIP_DEFLATED) as z:
         for p in payload+[out/'export-manifest.json']:z.write(p,p.name)
-    return {'directory':str(out),'version':data['version'],'pdf':str(pdf_path) if pdf_path else None,'owner_bundle':str(owner),'pdf_issue':manifest.get('pdf_issue'),'files':manifest['files']}
+    return {'directory':str(out),'version':data['version'],'pdf':str(pdf_path) if pdf_path else None,'pdf_warning':pdf_warning,'owner_bundle':str(owner),'files':manifest['files']}
+
+def folder_sync(data, folder):
+    folder=pathlib.Path(folder)
+    files=references(data)
+    for name,value in files.items():
+        write(folder/'Reference'/name,value)
+    write(folder/'brand-data.json',compact_profile(expand_profile(data) if data.get('schema_version')==2 else data))
+
+def starter(folder):
+    folder=pathlib.Path(folder)
+    folder.mkdir(parents=True,exist_ok=False)
+    raw=read(ROOT/'brand-data.json')
+    if raw['version'] != 0 or raw.get('answers'): raise ValueError('Starter requires the blank distribution template')
+    raw['brand_id']='brand-'+uuid.uuid4().hex
+    raw['primary_home']='My Brand Brain external folder'
+    folder_sync(raw,folder)
+    write(folder/'START HERE.md',"""# My Brand Brain
+This folder is the sole live answer store. Choose local storage, private Google Drive or private GitHub. Connect this exact master to your AI and save its locator and retrieval rule in persistent account preferences. Verify in a fresh normal chat; see Method/platform-setup.md. Read Reference/brand-index.md and only the relevant domain references for everyday tasks. Check versions and brand ID. For permanent approved changes, read brand-data.json, preserve unrelated records, increment the version once, regenerate references, and verify from disk. Use Method/brand_brain.py folder-save --folder with a confirmed patch and current base version/hash. Never edit both apps concurrently. Do not use an installed skill or workbook snapshot as the master.
+""")
+    method=folder/'Method';method.mkdir()
+    for name in ('SKILL.md','brand_brain.py','field-map.json','field-index.md','source-book.docx','book-fields.md','interview.md','data-format.md','saving-and-exports.md','platform-setup.md','use-and-update.md','section-guide.md'):
+        shutil.copyfile(ROOT/name,method/name)
+    return {'folder':str(folder),'version':0}
+
+def folder_save(folder, patch, authorised):
+    folder=pathlib.Path(folder)
+    if not (folder/'START HERE.md').is_file() or not (folder/'Reference'/'brand-index.md').is_file(): raise ValueError('Not a supported master folder')
+    if not patch.get('base_hash'): raise ValueError('Current base_hash required')
+    lock=folder/'.brand-brain-write.lock'
+    lock.mkdir()
+    try:
+        data=read(folder/'brand-data.json')
+        changed=apply_patch(data,patch,authorised)
+        folder_sync(changed,folder)
+        reread=read(folder/'brand-data.json')
+        if digest(reread)!=digest(changed): raise ValueError('Saved canonical readback mismatch')
+        for name,value in references(changed).items():
+            if (folder/'Reference'/name).read_text()!=value: raise ValueError('Reference readback mismatch: '+name)
+        return summary(reread)
+    finally:
+        lock.rmdir()
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--profile',default=str(ROOT/'brand-data.json'))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--profile',default=str(ROOT.parent/'brand-data.json' if ROOT.name=='Method' else ROOT/'brand-data.json'))
     sub=p.add_subparsers(dest='command',required=True)
+    t=sub.add_parser('starter');t.add_argument('--folder',required=True)
+    f=sub.add_parser('folder-save');f.add_argument('--folder',required=True);f.add_argument('--patch',required=True);f.add_argument('--confirmed-by-user',action='store_true')
     sub.add_parser('check');s=sub.add_parser('sync');s.add_argument('--out',required=True)
     a=sub.add_parser('apply');a.add_argument('--patch',required=True);a.add_argument('--out',required=True);a.add_argument('--confirmed-by-user',action='store_true');a.add_argument('--preview',action='store_true')
     e=sub.add_parser('export');e.add_argument('--out',required=True);e.add_argument('--pdf',action='store_true');e.add_argument('--final',action='store_true');e.add_argument('--target',choices=['standard','gemini-chat'],default='standard')
     i=sub.add_parser('import-book');i.add_argument('--input',required=True);i.add_argument('--out',required=True)
-    args=p.parse_args();data=read(args.profile)
+    args=p.parse_args()
+    if args.command=='starter': print(dump(starter(args.folder)));return
+    if args.command=='folder-save': print(dump(folder_save(args.folder,read(args.patch),args.confirmed_by_user)));return
+    data=read(args.profile)
     if args.command=='check': result=summary(data)
     elif args.command=='sync': sync(data,args.out);result=summary(data)
     elif args.command=='apply':

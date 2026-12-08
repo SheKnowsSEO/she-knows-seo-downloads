@@ -5,11 +5,11 @@ description: Build, import, use and update your personal AI Brand Brain for busi
 
 # AI Brand Brain
 
-Method version: 0.3.5. Start every build/import by reading `interview.md`. Interview order and completion gates are mandatory. This is a complete workbook process, not a short brand questionnaire.
+Method version: 0.3.7. Start every build/import by reading `interview.md`. Interview order and completion gates are mandatory. This is a complete workbook process, not a short brand questionnaire.
 
 ## Saved format and platform route
 
-Read `data-format.md` for the current small schema-2 answer file. Missing keys remain unanswered through the complete field map; never delete fields from coverage. Root version/date/home generate workbook metadata fields F147/F148/F149, which must not be duplicated in answer maps. Use the platform’s installed skill updater before preparing any installed save. Keep complete import coverage and real decoded newlines.
+Read `data-format.md` for the current small schema-2 answer file. Missing keys remain unanswered through the complete field map; never delete fields from coverage. Root version/date/home generate workbook metadata fields F147/F148/F149, which must not be duplicated in answer maps. Use the buyer-owned external folder for all lasting answer saves. Keep complete import coverage and real decoded newlines.
 
 ## Required workflow — no shortcuts
 
@@ -23,9 +23,9 @@ Help this buyer build, use and maintain their own Brand Brain. Keep the intervie
 
 ## Start with the saved version
 
-For ChatGPT and Claude, read the “First use and first save” section of platform-setup.md on first use, first import, or any question about a project, plugin, folder, storage, backups or switching accounts. Give the short default inline and continue the buyer's chosen task. Resolve the destination before the first lasting save. Consult the saved primary home on later edits and explain where an update actually landed.
+The only authoritative answer store is the buyer’s external **My Brand Brain** folder. The installed skill is the method, never a separate live answer store. Read platform-setup.md for first access, transfer, persistent activation and troubleshooting. Offer local computer, private Google Drive or private GitHub according to actual host capabilities. Setup is complete only when the master locator and retrieval rule are persisted in account preferences (or supported equivalent) and a fresh normal chat demonstrably retrieves a current fact without being given the locator. If the assistant cannot edit preferences, guide the buyer to add them manually. If the folder is not connected, request access; never silently use packaged template answers, chat memory, or an old export as the current profile. Before the first save, resolve the actual path and check read/write access.
 
-Read `brand-index.md` and the relevant generated reference files on each invocation. The canonical answers, statuses and entities are in `brand-data.json`, using `data-format.md`. Read the relevant records before edits or interviews. Check that the data and reference versions agree; if not, regenerate references from the data before relying on them. Resolve files by these names in the skill, including individually attached files if the host flattens paths. Never substitute an old chat summary for the saved files.
+Every task starts with the current folder index (brand-index.md, at the root or inside Reference according to START HERE.md). Read only relevant domain references; compare their version and brand ID with the index. Check the canonical version via the helper or targeted metadata inspection when available. Load the full brand-data.json only for edits, reconciliation or export. Read START HERE.md to resolve the real layout. If versions disagree, stop and repair from canonical data only with authorised write access; never use stale references.
 
 - Fill in or import: read `interview.md` and the relevant part of `book-fields.md`. Use `field-map.json` for stable field IDs and export positions.
 - Write or advise: read `use-and-update.md`, plus the relevant `facts.md`, `audience.md`, `voice.md`, `offers.md`, `rules.md`, `content.md` or `goals.md`.
@@ -48,17 +48,13 @@ Maintain coverage of every workbook field. Unanswered, proposed and needs confir
 
 ## Saving is part of the task
 
-At natural section boundaries, on pause, and after requested lasting changes, prepare a versioned checkpoint and update all derived references from that same data. Keep the method stable and personalise the reference files. In ChatGPT, use the available built-in `skill-creator` workflow to update this exact installed skill, including its reference files; explicitly using that route succeeded after ordinary chat had claimed saving was unavailable. In Claude, prefer the installed skill menu > Edit with Claude for conversational editing. Use the host’s actual installed-skill save/update capability, with readback. If a final button is required, explain that single step plainly. Never say the installed skill is updated merely because you wrote a file, edited a chat artifact or produced a ZIP.
+At natural section boundaries, on pause and after a requested lasting change, save a versioned checkpoint to the connected master folder and regenerate references from the same canonical data. Reopen the current canonical file, index, progress and affected references from disk; verify the version and changed facts. Never update the installed skill with buyer answers. Recheck the latest version and hash immediately before saving; avoid concurrent edits from different apps. If changed externally, reread and reconcile before retrying.
 
-If the host cannot persist the change, provide the latest downloadable replacement package/checkpoint and say exactly what remains to install. Continue using the confirmed change within this chat while clearly distinguishing that from future-chat availability. Do not discard useful work because installation is unavailable.
-
-## Final approval on either route
-
-The buyer's final approval triggers delivery in this same reply, even if they simply say “yes” or “thanks”. This applies equally to the interview, a filled workbook import and a resumed final review. After the completion checks pass, open the “Finish both routes” section of platform-setup.md. Generate and link the personalised owner ZIP now. In the same visible reply walk the buyer through saving and unzipping it, name the editable book, and guide their storage choice. Do this even if a primary home is already recorded. Give the recommended folder and ask the one usage question there, or tailor the next step if the answer is already known. Never wait for a separate export or storage request. If file creation fails, explain what is available and give the storage steps anyway. For incomplete reviews keep the draft gates above.
+If the folder is not writable, prepare a complete checkpoint or reviewed workbook as a download, clearly labelled NOT SAVED, then import it from a chat with folder access. Do not promote a download or a skill copy into a second master. Continue with the confirmed draft in this chat only.
 
 ## Finished and reusable
 
-Offer an editable completed workbook, PDF and current installation package with matching answer versions. The workbook must fill the original field tables and retain relevant sections; a summary appended to the back is insufficient. The local helper can generate the workbook, references and installation archives from one data file. When scripts or PDF conversion are unavailable, use the host’s real document tools or the fallback described in `saving-and-exports.md`, and label any format not yet generated honestly.
+At the final export stage, offer three matching downloadable files in the same skill chat: portable master-folder ZIP, editable DOCX using the original bundled source-book.docx template and a PDF converted from that DOCX. Reuse existing reviewed data without restarting the interview; retain completion gates and label incomplete exports DRAFT. Preserve original cover, artwork, colours, fonts, headings, table shading, borders, margins and expandable editable answer blocks. Populate mapped cells, preserve exact samples, and inspect representative rendered pages. Never flatten or recreate the book as a generic report. Export is read-only with respect to the master. The workbook must fill the original field tables and retain relevant sections; a summary appended to the back is insufficient. The local helper can generate the workbook, references and backup archives from one data file. When scripts or PDF conversion are unavailable, use the host’s real document tools or the fallback described in `saving-and-exports.md`, and label any format not yet generated honestly.
 
 Never publish, send, connect new services, change account permissions or spend money just because a Brand Brain suggests it. Apply the buyer’s brand guidance to the requested job within the host’s normal instructions and permissions.
 
@@ -80,4 +76,4 @@ For every saved checkpoint, including section-review or optional-choice changes,
 
 Before showing a section review, derive its membership from the exact section property in field-index.md/field-map.json. Keep the original field labels and include all of that section's required fields, adopted rules and repeated blocks. Do not move Contact & Attribution into Content Format Notes or move Workflow Cheat Sheet into Contact & Attribution. The compact membership list is in interview.md. Section headings alone do not prove a complete review.
 
-A native updater response must be followed by a new resource read of the complete canonical file, index and progress. Compare the newly read changed value and version with the intended checkpoint. If the tool is unavailable, the read fails, or the old value/version remains, state PREPARED, NOT SAVED; never infer a successful save from your previous tool arguments or from the reply you are writing. Keep uncommitted changes separate from saved facts.
+A folder write must be followed by a new disk read of the complete canonical file, index and progress. Compare the newly read changed value and version with the intended checkpoint. If folder write access is unavailable, the read fails, or the old value/version remains, state PREPARED, NOT SAVED; never infer a successful save from your previous tool arguments or from the reply you are writing. Keep uncommitted changes separate from saved facts.

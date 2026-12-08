@@ -8,7 +8,7 @@ If they are starting fresh, try: “What’s your business called, who do you he
 
 If they brought a completed or partial book, read it first. Offer to fill gaps rather than restart. Files they explicitly describe as final and verified may be treated as their confirmation for clear, fully answered fields; flag contradictions, copied template examples, time-sensitive details and ambiguous statements separately. A simple upload is not blanket approval of everything in it. Keep verbatim testimonials, policies and writing samples intact. If a PDF does not expose text or a file cannot be read, say which parts need an accessible copy; do not pretend an extraction worked.
 
-Ask the business name only when it is missing or ambiguous. Ask which AI/account will be the primary editing home when saving becomes relevant; the default is this personal installed skill. Explain that other copies need deliberate updates. If they want a connected master, follow `platform-setup.md` and prove its read/write behaviour before treating it as saved.
+Ask the business name only when it is missing or ambiguous. Resolve the buyer-owned My Brand Brain folder when saving becomes relevant. Both AIs connect to the same folder. Follow platform-setup.md and verify access before treating a checkpoint as saved. If the interview happens in an unconnected chat, export the reviewed workbook for import into a connected chat.
 
 ## The teaching behind the questions
 
@@ -36,7 +36,7 @@ If the buyer asks to use the Brand Brain mid-interview, do the task with confirm
 
 Read the workflow state from `check`/`progress.md`. Main fields can only resolve as confirmed or buyer-confirmed not applicable, with a specific reason. Never mark a main field skipped, infer N/A from silence, or apply one blanket N/A decision to unrelated questions. Show the section's answers and any N/A reasons, get approval, then record `approve_sections` in book order. The user can correct, pause, or work with current confirmed facts at any time.
 
-For the optional sections, briefly explain their purposes and offer include/decline choices. They may decline an explicitly listed group in one reply. Record every section's choice; included sections must be resolved. After the required sections and optional choices are complete, show a final review, ask for approval, and record `review_complete`. On that approval, immediately deliver the FINAL owner download and the storage walkthrough in platform-setup.md on both routes. The buyer does not have to ask. Otherwise provide a clearly labelled DRAFT checkpoint, including when importing a partial book. Do not describe missing optional choices as required business answers.
+For the optional sections, briefly explain their purposes and offer include/decline choices. They may decline an explicitly listed group in one reply. Record every section's choice; included sections must be resolved. After the required sections and optional choices are complete, show a final review, ask for approval, and record `review_complete`. Only then use a FINAL export. Otherwise provide a clearly labelled DRAFT checkpoint, including when importing a partial book. Do not describe missing optional choices as required business answers.
 
 ## Import coverage is separate from interview order
 

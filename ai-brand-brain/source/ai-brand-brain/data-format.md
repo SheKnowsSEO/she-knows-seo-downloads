@@ -23,7 +23,7 @@ Actual line breaks in an answer are represented once as `\n` in JSON syntax. Aft
 
 ## Native update transaction
 
-Load the platform's built-in skill updater before preparing an installed change. Read the current complete canonical file. Change only the requested keys, provenance and review state. Keep every unrelated answer/entity. Save the entire valid SMALL canonical file, not fragments or an illustrative code block. In the standard edition, update domain references and index/progress at the root version; domain files contain all relevant confirmed answers, not just the last change.
+Read the current external master before preparing a lasting change. Read the current complete canonical file. Change only the requested keys, provenance and review state. Keep every unrelated answer/entity. Save the entire valid SMALL canonical file, not fragments or an illustrative code block. In the standard edition, update domain references and index/progress at the root version; domain files contain all relevant confirmed answers, not just the last change.
 
 Before committing, compare old and new answer-key sets: every removed key needs the buyer's explicit removal or a deliberate status change. Reopen the persisted resources and check actual decoded values and version. If the updater is unavailable, deliver a complete replacement package and say it needs installing. Never substitute an empty or shortened file for a failed save.
 
@@ -35,7 +35,7 @@ Keep `import_audit` with exact keys `source` (filename), `source_answer_keys` (a
 
 Reconcile the entire source before claiming the import succeeded. A partial result, lost later section, truncated sample or “keep the remaining fields” placeholder is an incomplete import. Resume the review at the earliest unreviewed main section.
 
-The root book_version identifies the approved TEMPLATE/field map (2026-11-28), not the buyer’s filled-book answer version. Copy book_version, schema_version, method_version and brand_id from the installed profile unchanged during imports/answer edits. A source document labelled v5 is an old answer checkpoint; it must never overwrite book_version or method_version. Use root version for the new saved answer checkpoint and derive F147/F148/F149 from its metadata.
+The root book_version identifies the approved TEMPLATE/field map (2026-11-28), not the buyer’s filled-book answer version. Copy book_version, schema_version, method_version and brand_id from the current master profile unchanged during imports/answer edits. A source document labelled v5 is an old answer checkpoint; it must never overwrite book_version or method_version. Use root version for the new saved answer checkpoint and derive F147/F148/F149 from its metadata.
 
 ## Exact review and optional-choice objects
 

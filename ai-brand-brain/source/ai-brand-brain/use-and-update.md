@@ -1,8 +1,12 @@
+# Current activation rule (method 0.3.7)
+
+Use the account-wide standing instruction established in platform-setup.md to route ordinary business tasks to the current master. Do not require a magic phrase or repeat the folder link after successful setup. Confirm real file retrieval, not memory recall. If the host cannot activate or retrieve automatically, tell the buyer and use explicit invocation only as a fallback. Do not overwrite or copy their answers into persistent preferences.
+
 # Use and update the saved Brand Brain
 
 ## Use
 
-Start with `brand-index.md`, verify its version against `brand-data.json`, and read the domains needed for this task. For content, normally read voice, audience, facts and rules; add offers for a sales task and content for site/linking/design work. Read goals only for planning. If an attachment is unavailable, say which file is missing rather than improvising its contents.
+Read the current external folder index and the relevant domain files. Compare their brand IDs and versions; inspect canonical metadata without loading every answer when possible. Read full canonical data only for edits, repair or export. For content, normally read voice, audience, facts and rules; add offers for a sales task and content for site/linking/design work. Read goals only for planning. If an attachment is unavailable, say which file is missing rather than improvising its contents.
 
 Apply confirmed guidance without dumping the profile into the answer. Ask which segment or channel only when it affects the result and is not already clear. Match the actual writing samples and stated style rules together. Copying a sample’s anecdotes, results, dated offers or client details into new copy requires separate confirmed facts and permission to use those details. Write new copy in the buyer’s voice without claiming an unprovided personal experience.
 
@@ -10,7 +14,7 @@ Do not convert aspirations into proof. A dream press feature, planned launch, ta
 
 Only an offer with confirmed status **active** is currently purchasable. Coming-soon, paused, retired and unconfirmed-status records may be discussed accurately in their own context. Check its last-confirmed date, price/currency and any promotion date before using a deadline or price. Do not guess missing time zones. Expired dated bonuses are unavailable even when the main offer remains active. Compare the Expired Offers section, current priorities, calls to action and recurring templates for contradictions. If two approved facts disagree and recency cannot resolve it, ask.
 
-Apply only the requested scope. A newsletter-specific task can use newsletter guidance without forcing every task into that format. A project may supply a task brief; it does not silently overwrite the buyer’s permanent profile. These reference files do not guarantee automatic activation in every chat or every project. If needed, ask the user to invoke AI Brand Brain explicitly.
+Apply only the requested scope. A newsletter-specific task can use newsletter guidance without forcing every task into that format. A project may supply a task brief; it does not silently overwrite the buyer’s permanent profile. The standing preference routes ordinary business tasks to the master where the host supports persistent retrieval; do not require an explicit invocation except when that capability fails. Never promise every retrieval succeeds.
 
 ## Lasting updates
 
@@ -20,7 +24,7 @@ Before changing a profile, read its current records and version. Identify the ex
 
 The buyer’s newest explicit correction replaces an older confirmed fact. A retrieved webpage never wins silently over the buyer’s saved answer. Show the conflict and its source/date, then ask for confirmation if needed. Imported candidates must not overwrite confirmed records automatically.
 
-Prepare a change set for only the affected records, preserving source, status, category and confirmation dates. Generate a new answer version and last-updated date. Regenerate all derived reference files from that version and save through the host flow in `saving-and-exports.md`. Keep the core skill instructions unless a workflow change is actually requested. A saved correction should affect the next relevant task immediately; it must also pass installed-file verification before promising it for future chats.
+Prepare a change set for only the affected records, preserving source, status, category and confirmation dates. Generate a new answer version and last-updated date. Regenerate all derived reference files from that version and save through the host flow in `saving-and-exports.md`. Keep the core skill instructions unless a workflow change is actually requested. A saved correction should affect the next relevant task immediately; it must also pass external-folder readback verification before promising it for future chats.
 
 ## Review without nagging
 
