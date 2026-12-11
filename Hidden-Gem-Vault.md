@@ -1470,3 +1470,13 @@ Read the participant-approved offers/categories, exact sources, collection metho
   ]
 }
 ```
+
+## Self-improvement feedback loop
+
+**Continuous calibration (private, consent-based).** At meaningful milestones:
+
+- Observe concrete corrections, approvals, outcomes and recurring friction. Ask a focused question if feedback matters or is ambiguous; never infer a lasting preference from a one-off revision, silence or someone else's feedback.
+- Apply the correction to this task. Separate one-time decisions from proposed durable preferences. Save a lasting note only with the user's explicit approval, in their own private/local profile or approved private storage. Include scope, date and rationale; verify readback. If saving is unavailable, give a portable note without claiming persistence.
+- Reuse only relevant, approved history that is actually available. Follow newer instructions. Periodically review patterns against the real goal, verify that changes help, and remove stale or contradicted notes rather than overfit to one example.
+- Never automatically rewrite this Skill, bundled references, shared/installed source or another user's preferences. Show the proposed edit and destination, retain the prior revision for rollback, make only an authorised change, and verify it. These limits apply to any troubleshooting or feedback-bank instructions above.
+- Do not send feedback to a publisher, shared repository, external endpoint, another person or another account. Never retain customer/student records, identities, secrets, credentials, offensive cyber workflows or security/consent bypasses as learning notes. Do not weaken safeguards or run background learning without specific authorisation.
