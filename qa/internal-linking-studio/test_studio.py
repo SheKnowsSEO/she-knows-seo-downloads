@@ -18,7 +18,7 @@ parser.add_argument("zip", type=Path)
 parser.add_argument("--skip-browser", action="store_true")
 parser.add_argument("--skip-live-crawl", action="store_true")
 args = parser.parse_args()
-assert hashlib.sha256(args.zip.read_bytes()).hexdigest() == "14faea7ba1cd9575c6d28bfb85989d68002630ed35776b573907cc153e8bc5ab"
+assert hashlib.sha256(args.zip.read_bytes()).hexdigest() == "80912fe080414be33f64ac52967b673c999d7f21db70a251e84219943fc8c658"
 print(f"Verified student ZIP on {platform.platform()} / Python {platform.python_version()}", flush=True)
 
 def stop(proc):
@@ -73,7 +73,7 @@ with tempfile.TemporaryDirectory(prefix="Studio QA ") as temp:
         button = page.locator(f'[data-action="nav-group"][data-value="{group}"]')
         if button.get_attribute("aria-expanded") != "true":
             button.click()
-        page.locator(f'[data-action="nav"][data-value="{view}"]').click()
+        page.locator(f'#nav [data-action="nav"][data-value="{view}"]').click()
 
     proc, s = start(True)
     try:
